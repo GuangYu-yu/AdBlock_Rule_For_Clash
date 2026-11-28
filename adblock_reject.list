@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-11-28 18:54:40
+# Generated on: 2026-11-29 02:48:42
 # Generated AdBlock rules
-# Total entries: 503046
+# Total entries: 503045
 
 DOMAIN,0-0.fr
 DOMAIN,0-02.net
@@ -19379,7 +19379,6 @@ DOMAIN,adfp.fcloud.com.tr
 DOMAIN,adfp.send.microad.jp
 DOMAIN,adfpaces.ero-advertising.com
 DOMAIN,adfpoint.com
-DOMAIN,adfractal.com
 DOMAIN,adfree-stat.p3g.hu
 DOMAIN,adfrontiers.com
 DOMAIN,adfs.algomoneo.com
