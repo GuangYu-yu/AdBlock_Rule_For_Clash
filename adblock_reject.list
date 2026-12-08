@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-08 18:46:05
+# Generated on: 2026-12-09 06:18:32
 # Generated AdBlock rules
-# Total entries: 516495
+# Total entries: 516494
 
 DOMAIN,0-0.fr
 DOMAIN,0-02.net
@@ -389527,7 +389527,6 @@ DOMAIN,ssuperstats.observepoint.com
 DOMAIN,ssuphuld.wixstudio.com
 DOMAIN,ssupport-hcps-stf.weebly.com
 DOMAIN,ssupport-sfusd-dl.weebly.com
-DOMAIN,ssur.cc
 DOMAIN,ssuserau.qpon
 DOMAIN,ssushe.kennethcole.com
 DOMAIN,ssuvumo.ru
