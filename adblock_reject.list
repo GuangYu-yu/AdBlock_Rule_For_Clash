@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-10 18:32:37
+# Generated on: 2026-12-11 11:52:39
 # Generated AdBlock rules
-# Total entries: 516038
+# Total entries: 516036
 
 DOMAIN,0-0.fr
 DOMAIN,0-02.net
@@ -253335,7 +253335,6 @@ DOMAIN,media.contextweb.com
 DOMAIN,media.easyads.bg
 DOMAIN,media.elementsbehavioralhealth.com
 DOMAIN,media.espace-plus.net
-DOMAIN,media.ethicalads.io
 DOMAIN,media.eurolive.com
 DOMAIN,media.everlastnordic.dk
 DOMAIN,media.evolv.ai
@@ -349107,7 +349106,6 @@ DOMAIN,serveac.com
 DOMAIN,servebom.com
 DOMAIN,servecontent.net
 DOMAIN,served-by.pixfuture.com
-DOMAIN,servedby-buysellads.com
 DOMAIN,servedby.adbility-media.com
 DOMAIN,servedby.adcombination.com
 DOMAIN,servedby.addurance.com
