@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-18 17:24:22
+# Generated on: 2026-12-19 07:55:44
 # Generated AdBlock rules
-# Total entries: 524462
+# Total entries: 524463
 
 DOMAIN,0-0.fr
 DOMAIN,0-02.net
@@ -101905,6 +101905,7 @@ DOMAIN,cloudmich-a7968.firebaseapp.com
 DOMAIN,cloudmich-a7968.web.app
 DOMAIN,cloudminttrail.life
 DOMAIN,cloudmobi.net
+DOMAIN,cloudnaery.net
 DOMAIN,cloudninefresh.com
 DOMAIN,cloudnode-whatsapp.com
 DOMAIN,cloudntucfairpricecooperativeltdusa.subzenkzro.vu
