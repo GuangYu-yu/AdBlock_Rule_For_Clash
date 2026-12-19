@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-19 12:53:58
+# Generated on: 2026-12-19 18:38:16
 # Generated AdBlock rules
-# Total entries: 524824
+# Total entries: 524823
 
 DOMAIN,0-0.fr
 DOMAIN,0-02.net
@@ -51331,7 +51331,6 @@ DOMAIN,amz-information.fr
 DOMAIN,amz-prime.fr
 DOMAIN,amz-support-clients.fr
 DOMAIN,amz.boy.mybluehost.me
-DOMAIN,amz.run
 DOMAIN,amzaboprime001.pro
 DOMAIN,amzbr.com
 DOMAIN,amzcompte.fr
