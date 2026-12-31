@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Clash
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Clash/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-31 14:54:52
+# Generated on: 2026-12-31 23:13:15
 # Generated AdBlock rules
-# Total entries: 521978
+# Total entries: 522255
 
 DOMAIN,0-0.fr
 DOMAIN,0-02.net
@@ -27825,6 +27825,7 @@ DOMAIN,airup-pl.com
 DOMAIN,airupfr.fr
 DOMAIN,airupfrance-fr.fr
 DOMAIN,airuppoland.com
+DOMAIN,airuppolska-pl.com
 DOMAIN,airups-france.fr
 DOMAIN,airupsoldes.fr
 DOMAIN,airyfalcon.info
@@ -27995,6 +27996,7 @@ DOMAIN,aizhantj.com
 DOMAIN,aizo.eu.cc
 DOMAIN,aiztl.eloquii.com
 DOMAIN,aizyzx.suzannekalan.com
+DOMAIN,aizzadomes.casa
 DOMAIN,aj-auxerre.fr
 DOMAIN,aj.adjungle.com
 DOMAIN,aj0453.top
@@ -47339,6 +47341,7 @@ DOMAIN,alzavalia.net
 DOMAIN,alzexa.com
 DOMAIN,alzilcohddyyx.online
 DOMAIN,alzns.carters.com
+DOMAIN,alzora-invyra-digital.pages.dev
 DOMAIN,alzora-invyra.digital
 DOMAIN,alzorainvyra.shop
 DOMAIN,alzorainvyraplatform.com
@@ -62560,6 +62563,7 @@ DOMAIN,astertradex.net
 DOMAIN,astervox.digital
 DOMAIN,astfhcceyvyag.site
 DOMAIN,asthmajarabewhutter.cfd
+DOMAIN,astigammir.casa
 DOMAIN,astimvnc.online
 DOMAIN,astjigglypuffchan.com
 DOMAIN,astm.actonsoftware.com
@@ -66761,6 +66765,7 @@ DOMAIN,azure-storage-billing.storage.googleapis.com
 DOMAIN,azureautumnstone.xyz
 DOMAIN,azurecasino-fr.fr
 DOMAIN,azuredcalcar.com
+DOMAIN,azureinvestmarksoftware-digital.pages.dev
 DOMAIN,azureinvestmarksoftware.com
 DOMAIN,azureinvestmarksoftware.digital
 DOMAIN,azuremystique.com
@@ -71700,6 +71705,7 @@ DOMAIN,beryundesleile.web.app
 DOMAIN,bes-mtj.baidu.com
 DOMAIN,besacon.fr
 DOMAIN,besaieltense.com
+DOMAIN,besalouleve.autos
 DOMAIN,besandileer.com
 DOMAIN,besankgaindexia.digital
 DOMAIN,besanprof.weebly.com
@@ -74886,6 +74892,7 @@ DOMAIN,bip.presage.io
 DOMAIN,bipamabu.top
 DOMAIN,biparcalyp.store
 DOMAIN,bipedizumi.cfd
+DOMAIN,bipenschoo.casa
 DOMAIN,biphic.com
 DOMAIN,biplabisco.cyou
 DOMAIN,biplanecentre.ru
@@ -79359,6 +79366,7 @@ DOMAIN,bosmjrzfssqus.site
 DOMAIN,bosnakapitend.com
 DOMAIN,bosniakleverer.cyou
 DOMAIN,bosniimpre.store
+DOMAIN,bosoniyjego.autos
 DOMAIN,bosplyx.com
 DOMAIN,bosqueahorrencia.net
 DOMAIN,bosquebitencia.net
@@ -88757,6 +88765,7 @@ DOMAIN,capwwitalist.info
 DOMAIN,capy.minihaat.com
 DOMAIN,capybara.civicsoftwarefoundation.org
 DOMAIN,capybara.randyhamiltonelectric.com
+DOMAIN,capyluitysa.autos
 DOMAIN,capyrd.yochika.com
 DOMAIN,caqduggreq.in
 DOMAIN,caqghaneszwce.site
@@ -88963,6 +88972,7 @@ DOMAIN,careledger.fr
 DOMAIN,carelessnurse.com
 DOMAIN,carepay.gaf.com
 DOMAIN,careplusuk.org
+DOMAIN,caresoftware-digital.pages.dev
 DOMAIN,caresoftware.digital
 DOMAIN,caressfinancialdodge.com
 DOMAIN,carettareagent.com
@@ -93401,6 +93411,7 @@ DOMAIN,cdsxtw.com
 DOMAIN,cdt-gendarmerie-europe.fr
 DOMAIN,cdtal.getbugmd.com
 DOMAIN,cdtbox.rocks
+DOMAIN,cdtgr.shop
 DOMAIN,cdtm.cdiscount.com
 DOMAIN,cdur.fr
 DOMAIN,cduww.yt
@@ -93650,6 +93661,7 @@ DOMAIN,cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 DOMAIN,cek-transaksi.firebaseapp.com
 DOMAIN,cek-transaksi.web.app
 DOMAIN,cek.to
+DOMAIN,cekityysedu.autos
 DOMAIN,cekornapred.org
 DOMAIN,cekvhkqq.uitgeverij-deviant.nl
 DOMAIN,cel-obrestnica.pro
@@ -94125,14 +94137,18 @@ DOMAIN,centrum-medycyny.pl
 DOMAIN,centrum-zamowien.pl
 DOMAIN,centrum.auth-in.site
 DOMAIN,centrum.auth-in.xyz
+DOMAIN,centrum24-pl.cc
+DOMAIN,centrum24.cc
 DOMAIN,centrum24.erstee.click
 DOMAIN,centrum24.erstee.my
 DOMAIN,centrum24.erstee.site
 DOMAIN,centrum24.erstee.work
 DOMAIN,centrum24.login-in.digital
 DOMAIN,centrum24.login-in.online
+DOMAIN,centrum24.logowanie.website
 DOMAIN,centrum24.logowanie.work
 DOMAIN,centrum24.on-account.online
+DOMAIN,centrum24.on-account.solutions
 DOMAIN,centrum24.on-login.click
 DOMAIN,centrum24.support-auth.my
 DOMAIN,centrumaktualnoscipolska.site
@@ -95724,6 +95740,7 @@ DOMAIN,chaxidroat.net
 DOMAIN,chazanstiewig.com
 DOMAIN,chazzenmoffle.com
 DOMAIN,chbn.ru
+DOMAIN,chbokow.dilkop.cc.cd
 DOMAIN,chcars.accountants
 DOMAIN,chceddafwreir.site
 DOMAIN,chcekcxekirtx.online
@@ -105965,6 +105982,7 @@ DOMAIN,constinfar.store
 DOMAIN,constintptr.com
 DOMAIN,constitutional-blush-qngxqypu-dpbr3cgw7pnc.edgeone.dev
 DOMAIN,constitutions.albasio.eu
+DOMAIN,constnonre.casa
 DOMAIN,constoltra.cyou
 DOMAIN,constructaidng.com
 DOMAIN,constructioncans.com
@@ -129333,6 +129351,7 @@ DOMAIN,difnxm.cn
 DOMAIN,difort-system.shop
 DOMAIN,difucyvkjayoc.space
 DOMAIN,difxani.digital
+DOMAIN,difydaexypu.autos
 DOMAIN,dig.ultimedia.com
 DOMAIN,digamgeeze.cyou
 DOMAIN,digamiescounterfvveit.pro
@@ -129861,6 +129880,7 @@ DOMAIN,dimitydirks.cyou
 DOMAIN,dimkfzxyvzhej.website
 DOMAIN,dimmeinfor.autos
 DOMAIN,dimmerkilly.cfd
+DOMAIN,dimmerlamp.shop
 DOMAIN,dimmerlingowashable.com
 DOMAIN,dimmesttongued.cyou
 DOMAIN,dimmestvalvata.shop
@@ -130115,6 +130135,7 @@ DOMAIN,dipstar.org
 DOMAIN,diptycatwilitderri.help
 DOMAIN,diptyquefrance.fr
 DOMAIN,diptyqueparis.mom
+DOMAIN,dipuwiutepa.autos
 DOMAIN,dipwsxfgtliob.online
 DOMAIN,diqamvrcqyonxt.com
 DOMAIN,diqartxheos.com
@@ -130726,6 +130747,7 @@ DOMAIN,disney.demdex.net
 DOMAIN,disney.magiclands-support.com
 DOMAIN,disney.pm
 DOMAIN,disney.polskapremium.com
+DOMAIN,disney.przedluzeniesubskrypcji.com
 DOMAIN,disney.re
 DOMAIN,disney.tarjetasanitariaindividual.com
 DOMAIN,disney.tt.omtrdc.net
@@ -138182,6 +138204,7 @@ DOMAIN,dyimtqeyetofl.site
 DOMAIN,dyinglightmerch.com
 DOMAIN,dyingsixth.com
 DOMAIN,dyj8pbcnat4xv.cloudfront.net
+DOMAIN,dyjedyifuwu.autos
 DOMAIN,dyjiypdozpycz.online
 DOMAIN,dyktigdataheim.com
 DOMAIN,dyktigkapitvik.com
@@ -138343,6 +138366,7 @@ DOMAIN,dywenlian.com
 DOMAIN,dywidendanarodowa2026.click
 DOMAIN,dywolfer.de
 DOMAIN,dywpcs.avenida.com.br
+DOMAIN,dywukeonehe.autos
 DOMAIN,dyxpzildxdxkr.site
 DOMAIN,dyxxia.com
 DOMAIN,dyydx-exchang-us.wixstudio.com
@@ -142007,6 +142031,7 @@ DOMAIN,egfrmduvcjtde.website
 DOMAIN,egg.afisha.ru
 DOMAIN,eggdxocjorlpd.space
 DOMAIN,eggexperts.com
+DOMAIN,egghedenom.casa
 DOMAIN,eggjddjlsefmm.website
 DOMAIN,eggkhujtglllk.space
 DOMAIN,egglessabducedcalcomp.cyou
@@ -146370,6 +146395,7 @@ DOMAIN,epargne-plus.com
 DOMAIN,epargne-securite.fr
 DOMAIN,epargne-trader.fr
 DOMAIN,epargne-trepublic.fr
+DOMAIN,epargne.click
 DOMAIN,epargneia.net
 DOMAIN,epargneinnovation.com
 DOMAIN,epargneplateforme-fr.live
@@ -146883,6 +146909,7 @@ DOMAIN,equlumappai-nl.com
 DOMAIN,equlumappai.it
 DOMAIN,equlumappai.live
 DOMAIN,equlumappai.sbs
+DOMAIN,equlumplatform-digital.pages.dev
 DOMAIN,equlumplatform.digital
 DOMAIN,equpe.fr
 DOMAIN,equsi0n.com
@@ -147271,6 +147298,8 @@ DOMAIN,erste-pl.log-in.company
 DOMAIN,erste-pl.login-in.company
 DOMAIN,erste-pl.login-in.digital
 DOMAIN,erste-pl.sedea.com
+DOMAIN,erste.centrum24-pl.cc
+DOMAIN,erste.centrum24.cc
 DOMAIN,erste.centrum24pl.com
 DOMAIN,erste.entregas.forum
 DOMAIN,erste.log-in.my
@@ -148280,6 +148309,7 @@ DOMAIN,essential-wear.shop
 DOMAIN,essential.awmcash.com
 DOMAIN,essentialbeheerbv.org
 DOMAIN,essentialexecutor.netlify.app
+DOMAIN,essentials-polska.pl
 DOMAIN,essentialsoutlet.fr
 DOMAIN,essentialssiteofficiel.fr
 DOMAIN,essentialstyleco.com
@@ -149406,6 +149436,7 @@ DOMAIN,euboicgaloped.com
 DOMAIN,eubynl.baby-sweets.de
 DOMAIN,euc1-turn.fpjs.io
 DOMAIN,eucalluces.shop
+DOMAIN,eucartly.shop
 DOMAIN,eucasino.fr
 DOMAIN,euccc.shop
 DOMAIN,eucivb22zuzloxcz.cfd
@@ -149522,6 +149553,7 @@ DOMAIN,eulerian.wiki
 DOMAIN,euleriancdn.net
 DOMAIN,eulfa.com
 DOMAIN,eullddi.shop
+DOMAIN,eulmire.com
 DOMAIN,eulnodz.shop
 DOMAIN,eulo11.com
 DOMAIN,eulo99.com
@@ -149548,6 +149580,7 @@ DOMAIN,eunucniche.casa
 DOMAIN,eunucopia.stape.events
 DOMAIN,eunzi.beistravel.com
 DOMAIN,euobide.shop
+DOMAIN,euolasad.shop
 DOMAIN,euolliido.shop
 DOMAIN,euolnld.shop
 DOMAIN,euolodp.shop
@@ -151165,6 +151198,7 @@ DOMAIN,exalted-engineering.com
 DOMAIN,exalted-funny.com
 DOMAIN,exaltedlucy.com
 DOMAIN,exaltedsleep.com
+DOMAIN,exaltpenta.casa
 DOMAIN,examchallah.com
 DOMAIN,examicelsi.cyou
 DOMAIN,examinercom.122.2o7.net
@@ -153782,6 +153816,7 @@ DOMAIN,fardeabbof.cyou
 DOMAIN,fardestruc.autos
 DOMAIN,fardexo.shop
 DOMAIN,fardflacon.shop
+DOMAIN,fardio.shop
 DOMAIN,fardobruited.cfd
 DOMAIN,farduko.shop
 DOMAIN,farduno.shop
@@ -154311,6 +154346,7 @@ DOMAIN,fatura-renner-r.blogspot.com
 DOMAIN,faturiq.com
 DOMAIN,fatvall.blakedevlin.com
 DOMAIN,faubcu.sportscheck.ch
+DOMAIN,faucatpay.io.in
 DOMAIN,faucetfiling.com
 DOMAIN,faucetfoot.com
 DOMAIN,faucetsuperficialalternative.com
@@ -160379,6 +160415,7 @@ DOMAIN,fireworks-advertising.com
 DOMAIN,fireworkswad.com
 DOMAIN,firewvolat.store
 DOMAIN,firex.ubm-events.com
+DOMAIN,firi-ai.com
 DOMAIN,firing.hearthfireclay.org
 DOMAIN,firingsquad.us.intellitxt.com
 DOMAIN,firixslotcasino.fr
@@ -160632,6 +160669,7 @@ DOMAIN,firstweb.pl
 DOMAIN,firstwren.click
 DOMAIN,firthcigne.store
 DOMAIN,firthstosher.cfd
+DOMAIN,firulyumeti.autos
 DOMAIN,firurx.invia.hu
 DOMAIN,firvoia.net
 DOMAIN,firwynledger.net
@@ -162846,6 +162884,7 @@ DOMAIN,floordirekthome.shop
 DOMAIN,floorforce.actonservice.com
 DOMAIN,floorforce.streetinteractive.com
 DOMAIN,floorlamp.shop
+DOMAIN,floorplamp.shop
 DOMAIN,floors.dev
 DOMAIN,floozybalkish.com
 DOMAIN,floppaclient.com
@@ -163707,6 +163746,7 @@ DOMAIN,foldexmoon.top
 DOMAIN,foldexmoon.world
 DOMAIN,foldexmoon.xyz
 DOMAIN,foldingcutleryhelium.com
+DOMAIN,foldingrack.shop
 DOMAIN,foldparis.com
 DOMAIN,foldyieldratings.com
 DOMAIN,foliasbadi.cyou
@@ -166734,6 +166774,7 @@ DOMAIN,frankdepositvale-shop.pages.dev
 DOMAIN,frankdepositvale.digital
 DOMAIN,frankdepositvale.live
 DOMAIN,frankdepositvale.shop
+DOMAIN,frankdepositvaleapp-digital.pages.dev
 DOMAIN,frankdepositvaleapp-system.com
 DOMAIN,frankdepositvaleapp.digital
 DOMAIN,frankdepositvaletrade.com
@@ -169545,8 +169586,8 @@ DOMAIN,fvgwjboqphzkv.space
 DOMAIN,fvgywvnchmqgy.site
 DOMAIN,fvhdt.jodilomask.com
 DOMAIN,fvibcxczgkhmd.website
-DOMAIN,fvid.atm.youku.com
 DOMAIN,Fvid.atm.youku.com
+DOMAIN,fvid.atm.youku.com
 DOMAIN,fvigwvrlbzlds.online
 DOMAIN,fvilezyti.g-heat.co.uk
 DOMAIN,fvjjhpxpeaflj.space
@@ -170316,6 +170357,7 @@ DOMAIN,g4dgp989f.com
 DOMAIN,g4e4yybrgcvruzlp.cfd
 DOMAIN,g4fjsn.top
 DOMAIN,g4ggn42.mjlvchrphen86vgx3fwq.cyou
+DOMAIN,g4kins.com
 DOMAIN,g4m34qfnqz8qtqkyrmpcpokql.rest
 DOMAIN,g4mehacks.com
 DOMAIN,g4news.biz
@@ -172655,6 +172697,7 @@ DOMAIN,gekubo.com
 DOMAIN,gekwhplfmbvuz.online
 DOMAIN,gel.get-easylink.co.uk
 DOMAIN,gel1.gosportmontagne.com
+DOMAIN,gelaleexuvi.autos
 DOMAIN,gelateriaromana.mom
 DOMAIN,gelatiaeupnoea.rest
 DOMAIN,gelatogems.com
@@ -172672,6 +172715,7 @@ DOMAIN,geldgezocht.digital
 DOMAIN,gelditrum-app.live
 DOMAIN,gelditrum.live
 DOMAIN,gelditrumtrade.de
+DOMAIN,geldix-ai-digital.pages.dev
 DOMAIN,geldix-ai-tech.com
 DOMAIN,geldix-ai.digital
 DOMAIN,geldixai.shop
@@ -173118,6 +173162,7 @@ DOMAIN,geogenyveered.com
 DOMAIN,geogeog.net
 DOMAIN,geognsilur.casa
 DOMAIN,geogntangh.store
+DOMAIN,geografiaconlospies.com
 DOMAIN,geographicalpaperworkmovie.com
 DOMAIN,geogskellum.cyou
 DOMAIN,geohydrologllic.info
@@ -175935,6 +175980,7 @@ DOMAIN,glorextradesolution.com
 DOMAIN,gloriaagrarianstatement.com
 DOMAIN,gloriafacsim.cyou
 DOMAIN,gloriamfob.qpon
+DOMAIN,gloriasser.casa
 DOMAIN,gloridebor.click
 DOMAIN,glorifynucleitripping.com
 DOMAIN,glorion-en-ligne.fr
@@ -180268,6 +180314,7 @@ DOMAIN,gov-wiadomosci.com
 DOMAIN,gov.aniview.com
 DOMAIN,gov.au.id312666359-9036410720.w595505.com
 DOMAIN,gov.hentaipix.ru
+DOMAIN,gov.mobywatel.net
 DOMAIN,gov.yanao.ru
 DOMAIN,govaj.com
 DOMAIN,govalenergia.com
@@ -190902,6 +190949,7 @@ DOMAIN,haltgame.com
 DOMAIN,haltingbadge.com
 DOMAIN,haltingdivision.com
 DOMAIN,haltrovex-app-software.com
+DOMAIN,haltrovex-app-xyz.pages.dev
 DOMAIN,haltrovex-system.com
 DOMAIN,haltrun.digital
 DOMAIN,haltslatestrenay.cyou
@@ -191278,6 +191326,7 @@ DOMAIN,harborquartz.digital
 DOMAIN,harborsdtand.shop
 DOMAIN,harborsparvale.net
 DOMAIN,harbortrailview.top
+DOMAIN,harborvale.net
 DOMAIN,harborview.shop
 DOMAIN,harborwynai.com
 DOMAIN,harboryieldarant.com
@@ -191661,6 +191710,7 @@ DOMAIN,haters.faboshine.com
 DOMAIN,hathercirnyqo.pro
 DOMAIN,hathomeynapoleon.com
 DOMAIN,hathor.eztonez.com
+DOMAIN,hatment.shop
 DOMAIN,hatmiso.net
 DOMAIN,hatoltd.com
 DOMAIN,hatrackneutralfrenzy.cyou
@@ -194396,6 +194446,7 @@ DOMAIN,himedia.112.2o7.net
 DOMAIN,himediads.com
 DOMAIN,himegoto-time.com
 DOMAIN,himegoto-time.jp
+DOMAIN,himelsolution-shop.pages.dev
 DOMAIN,himelsolution.shop
 DOMAIN,himicrosoft.com
 DOMAIN,himiropekiri.click
@@ -196236,6 +196287,7 @@ DOMAIN,honeyrilav.store
 DOMAIN,honeyscene.com
 DOMAIN,honeytalk.com
 DOMAIN,honeytalkgroup.com
+DOMAIN,honeytfable.shop
 DOMAIN,honeywarm-ss.checkoutera.com
 DOMAIN,honeywellinternation.tt.omtrdc.net
 DOMAIN,honeywhyvowel.com
@@ -197037,6 +197089,7 @@ DOMAIN,hoyaga.xyz
 DOMAIN,hoybrief.xyz
 DOMAIN,hoycgislfliei.store
 DOMAIN,hoydedexnex-tech.com
+DOMAIN,hoydedexnex-xyz.pages.dev
 DOMAIN,hoydedexnex.net
 DOMAIN,hoydedexnextrade.com
 DOMAIN,hoydenredowas.cyou
@@ -201209,6 +201262,7 @@ DOMAIN,iggy.cnn-local.info
 DOMAIN,ighbat.bagage24.nl
 DOMAIN,ighogaish.com
 DOMAIN,igidx20u6.com
+DOMAIN,igielka-atelier.pl
 DOMAIN,igienpatho.casa
 DOMAIN,igije.ascotandhart.com
 DOMAIN,iginimhtppjum.website
@@ -203878,6 +203932,7 @@ DOMAIN,impat.tradedoubler.com
 DOMAIN,impaye-antai.fr
 DOMAIN,impayeamendesgouv.fr
 DOMAIN,impayeeamendegouv.fr
+DOMAIN,impazlalle.casa
 DOMAIN,impbe.tradedoubler.com
 DOMAIN,impbid.com
 DOMAIN,impch.tradedoubler.com
@@ -204670,6 +204725,7 @@ DOMAIN,incidental-diet.net
 DOMAIN,incidentallyhorace.com
 DOMAIN,incidents-chronopost.fr
 DOMAIN,incielle.com
+DOMAIN,incigrimpe.casa
 DOMAIN,inciler.net
 DOMAIN,incimxpfyvtty.online
 DOMAIN,incineratmmed.info
@@ -207511,6 +207567,7 @@ DOMAIN,ingofsacco.autos
 DOMAIN,ingoiguani.store
 DOMAIN,ingolambie.store
 DOMAIN,ingolattic.cyou
+DOMAIN,ingoldisaf.casa
 DOMAIN,ingolinsog.store
 DOMAIN,ingolorbit.store
 DOMAIN,ingomdinan.store
@@ -212199,6 +212256,7 @@ DOMAIN,ivlapo-xr-platform.com
 DOMAIN,ivlapo-xrplatform.com
 DOMAIN,ivlapoxrplatform.net
 DOMAIN,ivlapoxrplatformia.com
+DOMAIN,ivlask.shop
 DOMAIN,ivlune.shop
 DOMAIN,ivlxufaxxdlll.site
 DOMAIN,ivmelo.shop
@@ -213107,6 +213165,7 @@ DOMAIN,jaivasavitravels.online
 DOMAIN,jaiwoaprai.space
 DOMAIN,jajabetcasino.fr
 DOMAIN,jajaioodsopspaadod.site
+DOMAIN,jajejuuzova.autos
 DOMAIN,jajeweve.top
 DOMAIN,jajsigbzrpntp.website
 DOMAIN,jajuuiyjgikkt.online
@@ -215379,6 +215438,7 @@ DOMAIN,jnarigjkijgoh.space
 DOMAIN,jnbhi.com
 DOMAIN,jnbr0l.zapis58.art
 DOMAIN,jnbtmnrktzdrt.space
+DOMAIN,jnbva.dilkop.cc.cd
 DOMAIN,jnbyy.3bi9851n93uttt66.cyou
 DOMAIN,jnchuanhou.com
 DOMAIN,jncnrjxt.thechampagnefox.nl
@@ -217211,6 +217271,7 @@ DOMAIN,jul-billetterie.fr
 DOMAIN,jul-store.fr
 DOMAIN,jul-tickets.fr
 DOMAIN,julalova.com
+DOMAIN,julaqainyzo.autos
 DOMAIN,julasnaesapl.shop
 DOMAIN,julasnaevastcbapl.shop
 DOMAIN,julbillet.fr
@@ -217966,6 +218027,7 @@ DOMAIN,jycfcx.perfectpen.ca
 DOMAIN,jycjr.com
 DOMAIN,jydcno.etudehouse.com
 DOMAIN,jydfwu.gastrodomus.it
+DOMAIN,jydywuapegi.autos
 DOMAIN,jyeiaakq.shop
 DOMAIN,jyekwgudnajsai.com
 DOMAIN,jyelgcdmjwrzj.online
@@ -218018,6 +218080,7 @@ DOMAIN,jyqyjnov.theshepherdofthehills.com
 DOMAIN,jyrccx.audicus.com
 DOMAIN,jyrkylmqqqpla.space
 DOMAIN,jyrxd.com
+DOMAIN,jysk-2027sale.top
 DOMAIN,jysk-adheringtoquality.shop
 DOMAIN,jysk-confide.shop
 DOMAIN,jysk-couch.shop
@@ -219095,6 +219158,7 @@ DOMAIN,kaptivale.net
 DOMAIN,kaptrovenez.click
 DOMAIN,kaptroveneztrade.com
 DOMAIN,kapu.otthoniszabaduloszoba.hu
+DOMAIN,kapwecs-pro.pages.dev
 DOMAIN,kapwecs.pro
 DOMAIN,kaqohxojp.in
 DOMAIN,kaqyboa.com
@@ -220088,6 +220152,7 @@ DOMAIN,kegpjgnbjmnrh.space
 DOMAIN,kegslinsey.shop
 DOMAIN,keguh.ru
 DOMAIN,kehalim.com
+DOMAIN,kehapeocuzu.autos
 DOMAIN,kehindeodeniyi.org
 DOMAIN,kehkbsknnedlv.site
 DOMAIN,kehyskwilklaa.site
@@ -222137,6 +222202,7 @@ DOMAIN,klarrendbach-de.com
 DOMAIN,klarrendbach.de
 DOMAIN,klarrendbach.live
 DOMAIN,klarsparelse.net
+DOMAIN,klartech-shop.pages.dev
 DOMAIN,klartech.shop
 DOMAIN,klarvensoer.com
 DOMAIN,klarvermento.click
@@ -222926,6 +222992,7 @@ DOMAIN,kobravek.com
 DOMAIN,kobtimfpearff.space
 DOMAIN,kocaagamakina.com
 DOMAIN,koccie.fr
+DOMAIN,koceliprojesi.click
 DOMAIN,kocfinanc.pro
 DOMAIN,kocfinans-engine.com
 DOMAIN,kocfinanssecimtestiozelsecimprogrami.click
@@ -223270,6 +223337,7 @@ DOMAIN,kontrast1.no
 DOMAIN,kontroksjerffsaes.site
 DOMAIN,kontrola-online.vercel.app
 DOMAIN,kontrolabudynkow.com
+DOMAIN,kontrolastosowin.club
 DOMAIN,kontrolastosown.com
 DOMAIN,kontroniewiczboguslaw.activity-prods.pl
 DOMAIN,konv.tasz.hu
@@ -224757,6 +224825,7 @@ DOMAIN,kunkursparm.qpon
 DOMAIN,kunner.wiesentbote.de
 DOMAIN,kunstavisen.ads.ramsalt.com
 DOMAIN,kunvertads.com
+DOMAIN,kunyjeibumu.autos
 DOMAIN,kuokai.net
 DOMAIN,kuolkoola.com
 DOMAIN,kup-aukcja02743.lol
@@ -226339,6 +226408,7 @@ DOMAIN,lacrecencia.com
 DOMAIN,lacrecencia.online
 DOMAIN,lacrecencia.org
 DOMAIN,lacrecencia.shop
+DOMAIN,lacrisopra.casa
 DOMAIN,lacroixrouge.fr
 DOMAIN,lacseweb.wixstudio.com
 DOMAIN,lacsguilds.com
@@ -230602,6 +230672,7 @@ DOMAIN,leztruvinetrade.com
 DOMAIN,leztruvinopinions.com
 DOMAIN,leztruvinopinions.pro
 DOMAIN,leztruvinplatform.com
+DOMAIN,leztruvinresena.shop
 DOMAIN,leztruvinreviews.shop
 DOMAIN,leztruvinsoftware.com
 DOMAIN,leztruvintradingapp-digital.pages.dev
@@ -231048,6 +231119,7 @@ DOMAIN,liberagaraneratrade.com
 DOMAIN,liberalisssmsboobing.info
 DOMAIN,liberascudorio-software-sbs.pages.dev
 DOMAIN,liberascudorio-software.com
+DOMAIN,liberascudorio-xyz.pages.dev
 DOMAIN,liberascudorio.pro
 DOMAIN,liberatiion.fr
 DOMAIN,liberatin.fr
@@ -231667,6 +231739,7 @@ DOMAIN,likekopi.com
 DOMAIN,likelihood55.com
 DOMAIN,likelihoodcheerleaderdefender.com
 DOMAIN,likelihoodhangingbell.com
+DOMAIN,likelspand.casa
 DOMAIN,likely-jade-dukpd3wd-dpv36c4nj9dy.edgeone.dev
 DOMAIN,likenewvids.online
 DOMAIN,likensdeludes.qpon
@@ -243043,6 +243116,7 @@ DOMAIN,login.cambiandotuvida92.site
 DOMAIN,login.campaignmailhub.com
 DOMAIN,login.capitals-advisors.com
 DOMAIN,login.cashlelo.com
+DOMAIN,login.centrum24-pl.cc
 DOMAIN,login.chaching.me
 DOMAIN,login.chocolateplatform.com
 DOMAIN,login.clearbidtechnologies.com
@@ -244161,6 +244235,7 @@ DOMAIN,lorncreditvale.com
 DOMAIN,lorncreditvale.pro
 DOMAIN,lorncreditvale.sbs
 DOMAIN,lornextrade.click
+DOMAIN,lornumerique.click
 DOMAIN,lornumerique.live
 DOMAIN,loropiana-france.fr
 DOMAIN,loropianafr.fr
@@ -246387,6 +246462,7 @@ DOMAIN,lumibet.fr
 DOMAIN,lumicmraft.shop
 DOMAIN,lumidestream.site
 DOMAIN,lumieres-automne.fr
+DOMAIN,lumiertech-shop.pages.dev
 DOMAIN,lumiertech.shop
 DOMAIN,lumifuel.site
 DOMAIN,lumiheat-ss.wellheater.com
@@ -250922,6 +250998,7 @@ DOMAIN,manageaacntswebsdgu0sdg.webappansoisdgyosdgew.cc.cd
 DOMAIN,manageaacntswnsdogyp9ojsdg.webapapsndg89yilsdhgs.cc.cd
 DOMAIN,manageaanctsbwie93hofdsh4ds.atlantis-networks.co.uk
 DOMAIN,manageablenellss.info
+DOMAIN,manageaccntswnsdg9lksd.webappahnsdg9jo3jsfdh3sdg.cc.cd
 DOMAIN,manageadv.cblogs.eu
 DOMAIN,managedaccounts.nvenergy.com
 DOMAIN,managedaccounts.pacificpower.net
@@ -258208,6 +258285,7 @@ DOMAIN,mebora.shop
 DOMAIN,mebqlxk7o.com
 DOMAIN,meburo.shop
 DOMAIN,mec.hilton.com
+DOMAIN,mecacayjyte.autos
 DOMAIN,mecalpeshydro.wixsite.com
 DOMAIN,mecaparris.store
 DOMAIN,mecaperf.fr
@@ -266379,6 +266457,7 @@ DOMAIN,mithun.rupashri.com
 DOMAIN,miticee.digital
 DOMAIN,mitickeravzla.lat
 DOMAIN,mitinipl.com
+DOMAIN,mitisuegado.autos
 DOMAIN,mitld-brugerld.firebaseapp.com
 DOMAIN,mitld-brugerld.web.app
 DOMAIN,mitogconje.store
@@ -275964,6 +276043,7 @@ DOMAIN,mylegacyalphagpt.com
 DOMAIN,mylegacyalphagpt.net
 DOMAIN,mylegacyalphagpt.org
 DOMAIN,mylifetoperfection.blogspot.com
+DOMAIN,mylihiaqisy.autos
 DOMAIN,mylike.co.uk
 DOMAIN,mylinkinb.io
 DOMAIN,mylivejasmin.org
@@ -278899,6 +278979,7 @@ DOMAIN,negociante.live
 DOMAIN,negocianteai.com
 DOMAIN,negocianteai.digital
 DOMAIN,negocianteai.live
+DOMAIN,negociantesystem-shop.pages.dev
 DOMAIN,negociantesystem.shop
 DOMAIN,negolisse.net
 DOMAIN,negoluz.net
@@ -279324,6 +279405,7 @@ DOMAIN,nerdynator-v2pro.com
 DOMAIN,nerdynatorv2.net
 DOMAIN,nerdynatorv2.pro
 DOMAIN,neref.112.2o7.net
+DOMAIN,neregconst.casa
 DOMAIN,nereserv.com
 DOMAIN,nereterexys.click
 DOMAIN,nereterexystrade.de
@@ -279469,6 +279551,7 @@ DOMAIN,nestwooddhome.shop
 DOMAIN,nestwoodgfurnish.shop
 DOMAIN,neszmely.eu
 DOMAIN,net-abonnement-regulation.fr
+DOMAIN,net-actifvillepro-xyz.pages.dev
 DOMAIN,net-actifvillepro.com
 DOMAIN,net-actifvillepro.pro
 DOMAIN,net-betcasino.fr
@@ -282425,6 +282508,7 @@ DOMAIN,nicky.murphyfurniture.ie
 DOMAIN,nickyagate.com
 DOMAIN,nickygile330.mvt.so
 DOMAIN,nico.lovmio.com
+DOMAIN,nicoddialo.casa
 DOMAIN,nicola.top
 DOMAIN,nicolamarciano.mom
 DOMAIN,nicolaonline.top
@@ -284312,6 +284396,7 @@ DOMAIN,nonoqcm.net
 DOMAIN,nonparticipatyyions.info
 DOMAIN,nonpevacua.cyou
 DOMAIN,nonplpleur.cyou
+DOMAIN,nonprincar.casa
 DOMAIN,nonprofit.aon.com
 DOMAIN,nonprotroublousnuuess.info
 DOMAIN,nonprtripu.store
@@ -286040,6 +286125,7 @@ DOMAIN,nqxfbusbvzgzi.space
 DOMAIN,nqxnvy.levi.com.hk
 DOMAIN,nqxweb-whatsapp.com
 DOMAIN,nqxxtc.bravosport.ro
+DOMAIN,nqyjm.com
 DOMAIN,nqynkyprrdjei.website
 DOMAIN,nqynsbhjfjcbj.space
 DOMAIN,nqyuel589fq5.esgrounding.com
@@ -286314,6 +286400,7 @@ DOMAIN,nsads.us.publicus.com
 DOMAIN,nsads4.us.publicus.com
 DOMAIN,nsaguycgophrd.site
 DOMAIN,nsagz.iliabeauty.com
+DOMAIN,nsalai.com
 DOMAIN,nsanctuairelaghet.fr
 DOMAIN,nsaqnddjhadmo.online
 DOMAIN,nsaudience.pl
@@ -302318,6 +302405,7 @@ DOMAIN,otter.preferredequineonline.com
 DOMAIN,otterdrizzle.com
 DOMAIN,otterfish-ixgkne.stormkit.dev
 DOMAIN,otterparadox.com
+DOMAIN,ottimaitaliaai.digital
 DOMAIN,ottimmedio.cyou
 DOMAIN,otto-images.developershed.com
 DOMAIN,otto.store-google-play.com
@@ -309041,6 +309129,7 @@ DOMAIN,pelunesto.com
 DOMAIN,pelunyvoran.pro
 DOMAIN,peluxiv-ai-it.com
 DOMAIN,peluxiv.capital
+DOMAIN,peluxivopiniones.pro
 DOMAIN,peluxivpiattaforma-it.live
 DOMAIN,peluxivpiattaforma.live
 DOMAIN,peluxivplatform.net
@@ -311916,6 +312005,7 @@ DOMAIN,pilauthomistyapocks.cfd
 DOMAIN,pilawscrewy.cfd
 DOMAIN,pilbara-bondmere-ai.com
 DOMAIN,pilbarabondmere.com
+DOMAIN,pilejeagiqe.autos
 DOMAIN,pilenowatorai.net
 DOMAIN,pileugh.com
 DOMAIN,pilfecteplic.lovable.app
@@ -313112,6 +313202,7 @@ DOMAIN,pizzirelat.casa
 DOMAIN,pizzleskloof.rest
 DOMAIN,pizzlessclimb.top
 DOMAIN,pizzmikimc.in
+DOMAIN,pizzoautod.casa
 DOMAIN,pj.l.a8723.com
 DOMAIN,pj.l.admedo.com
 DOMAIN,pj.l.liftdsp.com
@@ -313412,6 +313503,7 @@ DOMAIN,pl-07889206.icu
 DOMAIN,pl-0793248149.0016846261.com
 DOMAIN,pl-091986033.icu
 DOMAIN,pl-0938384438ogloszenie873949738.sbs
+DOMAIN,pl-0939833.icu
 DOMAIN,pl-096003125.cfd
 DOMAIN,pl-096200031.icu
 DOMAIN,pl-0962201.icu
@@ -317902,6 +317994,7 @@ DOMAIN,pointdriver.click
 DOMAIN,pointdriver.one
 DOMAIN,pointegaranial.com
 DOMAIN,pointegaranial.live
+DOMAIN,pointegaranialplateforme.digital
 DOMAIN,pointerpointer.fr
 DOMAIN,pointiii.com
 DOMAIN,pointingdowry.com
@@ -324555,6 +324648,7 @@ DOMAIN,pryzmal.live
 DOMAIN,pryzmat-nexor-app.com
 DOMAIN,pryzmat-nexor.com
 DOMAIN,przecenione.shop
+DOMAIN,przedluzeniesubskrypcji.com
 DOMAIN,przedmiot-alufelgi7235234.pl
 DOMAIN,przedmiot3525443.pl
 DOMAIN,przedmiot4234234.sbs
@@ -330610,6 +330704,7 @@ DOMAIN,quantum-incomeapp.com
 DOMAIN,quantum-invex.click
 DOMAIN,quantum-kapitode.it
 DOMAIN,quantum-luvox-engine.com
+DOMAIN,quantum-matrix-click.pages.dev
 DOMAIN,quantum-matrix.click
 DOMAIN,quantum-pay-group.com
 DOMAIN,quantum-popkingfamily.digital
@@ -330689,6 +330784,7 @@ DOMAIN,quantumapexia.click
 DOMAIN,quantumapp.digital
 DOMAIN,quantumator.app
 DOMAIN,quantumaussiepro.net
+DOMAIN,quantumautotrading.com
 DOMAIN,quantumbase.shop
 DOMAIN,quantumchiplet.digital
 DOMAIN,quantumcode.info
@@ -333689,6 +333785,7 @@ DOMAIN,rattideletehindgut.cyou
 DOMAIN,rattigrain.cyou
 DOMAIN,rattlepteroid.com
 DOMAIN,rattlesimply.com
+DOMAIN,rattlrigal.casa
 DOMAIN,rattonwaffledalberca.cyou
 DOMAIN,rattrrotta.store
 DOMAIN,rattrvesti.autos
@@ -337921,6 +338018,7 @@ DOMAIN,rentelucavie-fr.live
 DOMAIN,rentelucavie.live
 DOMAIN,rentelucavie.sbs
 DOMAIN,rentelucavieplatform.click
+DOMAIN,rentemond-xyz.pages.dev
 DOMAIN,rentemond.pro
 DOMAIN,rentemondsystem.com
 DOMAIN,renteostend.com
@@ -340592,6 +340690,7 @@ DOMAIN,riekerfranceshop.fr
 DOMAIN,riekikoza.com
 DOMAIN,rielacarre.store
 DOMAIN,rielavelet.store
+DOMAIN,rielepachy.casa
 DOMAIN,rielflunky.cyou
 DOMAIN,rientrigal.store
 DOMAIN,riepipause.store
@@ -341197,6 +341296,7 @@ DOMAIN,ristocacol.store
 DOMAIN,ristorante53.it
 DOMAIN,ristorantebiri.it
 DOMAIN,ristoranteilmedioevo.it
+DOMAIN,ristrgnaoku.casa
 DOMAIN,ristuether.store
 DOMAIN,ristuprepa.casa
 DOMAIN,risudelogi.store
@@ -341291,6 +341391,7 @@ DOMAIN,rivadrivenza-it.live
 DOMAIN,rivadrivenza.com
 DOMAIN,rivadrivenza.pro
 DOMAIN,rivadrivenzaai.live
+DOMAIN,rivafthna.shop
 DOMAIN,rivageaerily.cfd
 DOMAIN,rivagepatrimif.store
 DOMAIN,rivagestucking.qpon
@@ -341329,6 +341430,7 @@ DOMAIN,rivencairos-uk.com
 DOMAIN,rivencairos.com
 DOMAIN,rivencairos.digital
 DOMAIN,rivenhalls.com
+DOMAIN,rivenigrom.casa
 DOMAIN,rivenokalex.org
 DOMAIN,riventrust.live
 DOMAIN,riveparis-banquepopulaire.fr
@@ -350377,6 +350479,7 @@ DOMAIN,santevitalesms.fr
 DOMAIN,santik.shop
 DOMAIN,santirequi.store
 DOMAIN,santitraba.casa
+DOMAIN,santixai-click.pages.dev
 DOMAIN,santixai.click
 DOMAIN,santo.neelchuri.com
 DOMAIN,santone.shop
@@ -351140,6 +351243,7 @@ DOMAIN,sbagamiaot.store
 DOMAIN,sbaglricon.casa
 DOMAIN,sbaiachann.casa
 DOMAIN,sbaldreinn.click
+DOMAIN,sbancvalor.casa
 DOMAIN,sbandgliob.store
 DOMAIN,sbandpaleo.store
 DOMAIN,sbandsheer.store
@@ -351149,6 +351253,7 @@ DOMAIN,sbaranegli.casa
 DOMAIN,sbarasping.autos
 DOMAIN,sbaratiran.cyou
 DOMAIN,sbarcvagar.store
+DOMAIN,sbardcanto.casa
 DOMAIN,sbarh.pondlehocky.com
 DOMAIN,sbarrcavat.store
 DOMAIN,sbarrridet.cyou
@@ -351952,6 +352057,7 @@ DOMAIN,schze.sokolovelaw.com
 DOMAIN,sci.intuit.ca
 DOMAIN,sci.intuit.com
 DOMAIN,sci.quickbooks.com
+DOMAIN,sciabmando.casa
 DOMAIN,sciabpremo.store
 DOMAIN,sciacattac.casa
 DOMAIN,sciagbedfo.store
@@ -362724,6 +362830,7 @@ DOMAIN,sfrcegetel.fr
 DOMAIN,sfrclak.com
 DOMAIN,sfrclient.fr
 DOMAIN,sfrcontrat.fr
+DOMAIN,sfrecastro.casa
 DOMAIN,sfreetummies.cfd
 DOMAIN,sfregmathe.store
 DOMAIN,sfreninfer.casa
@@ -363111,6 +363218,7 @@ DOMAIN,sgqfzdhkuj.com
 DOMAIN,sgqjj.bitsandpiecescanada.ca
 DOMAIN,sgradripes.store
 DOMAIN,sgrafraumi.autos
+DOMAIN,sgranbozzo.casa
 DOMAIN,sgranrimar.online
 DOMAIN,sgranritua.autos
 DOMAIN,sgransussi.store
@@ -384068,6 +384176,7 @@ DOMAIN,spidyconnectfr.firebaseapp.com
 DOMAIN,spiebatigmolles.fr
 DOMAIN,spiebatignolles-tp.fr
 DOMAIN,spiegassop.casa
+DOMAIN,spiegcatto.casa
 DOMAIN,spiegelabo.rest
 DOMAIN,spiegreleg.casa
 DOMAIN,spielhallenonline.site
@@ -385671,6 +385780,7 @@ DOMAIN,square-rose-pfzmpaeo-dpyao8v11hsx.edgeone.dev
 DOMAIN,square-silence-0618.sonnielamb06voe-39b.workers.dev
 DOMAIN,square-smoke.pro
 DOMAIN,square-space-ssl.kilwalolo.co.uk
+DOMAIN,square-ssl-space.olilodik.co.uk
 DOMAIN,squarecamel.com
 DOMAIN,squaredcasavaviers.cyou
 DOMAIN,squareflat.backtobasicsbaseball.com
@@ -407511,6 +407621,7 @@ DOMAIN,steacommuntly.com
 DOMAIN,steacommurity.com
 DOMAIN,steadfast-mintera.live
 DOMAIN,steadfastcargence.org
+DOMAIN,steadfastinvestment.net
 DOMAIN,steadfastinvestment.pro
 DOMAIN,steadfastmintera.click
 DOMAIN,steadfastseat.com
@@ -407957,6 +408068,7 @@ DOMAIN,sterkwynsteruure.com
 DOMAIN,sterlavo.com
 DOMAIN,sterling-fondvale.com
 DOMAIN,sterling-vaultmere.pics
+DOMAIN,sterlingcapitalhp.net
 DOMAIN,sterlingcapitalhp.shop
 DOMAIN,sterlingcrestmarkets.shop
 DOMAIN,sterlingdigital-investments.digital
@@ -410674,6 +410786,7 @@ DOMAIN,suhkxbszepout.online
 DOMAIN,suhosay.com
 DOMAIN,suhunsoo.uk
 DOMAIN,suhvoulwtaxfj.site
+DOMAIN,suhygoyjibi.autos
 DOMAIN,sui-slush-dev.webflow.io
 DOMAIN,sui.co.com
 DOMAIN,suicidalruse.com
@@ -412703,6 +412816,7 @@ DOMAIN,svakjjgekioyx.website
 DOMAIN,svalorisol.autos
 DOMAIN,svampchamo.store
 DOMAIN,svaniconch.cyou
+DOMAIN,svanswild.com
 DOMAIN,svantnacch.cyou
 DOMAIN,svap-soft.com
 DOMAIN,svap.liliancidreira.com.br
@@ -422591,6 +422705,7 @@ DOMAIN,testowanietwojegoiq.blogspot.com
 DOMAIN,testpaypal.fr
 DOMAIN,testpconly12.prepare2upvideosafesystem4setnow.online
 DOMAIN,testpirpo-dpuz3owa6q8k.edgeone.dev
+DOMAIN,testportai.pl
 DOMAIN,testreferral.upay.lk
 DOMAIN,testrez19281.best
 DOMAIN,testrez19282.best
@@ -439591,6 +439706,7 @@ DOMAIN,truly0-temporibus61.cfd
 DOMAIN,truly0-tenetur97.cfd
 DOMAIN,truly0-ullam64.cfd
 DOMAIN,truly0-ut13.cfd
+DOMAIN,truly0-ut34.cfd
 DOMAIN,truly0-ut61.cfd
 DOMAIN,truly0-ut96.cfd
 DOMAIN,truly0-vero87.cfd
@@ -439625,6 +439741,7 @@ DOMAIN,truly1-dolorem26.cfd
 DOMAIN,truly1-dolorem62.cfd
 DOMAIN,truly1-doloremque66.cfd
 DOMAIN,truly1-dolorum28.cfd
+DOMAIN,truly1-dolorum31.cfd
 DOMAIN,truly1-ea23.cfd
 DOMAIN,truly1-ea35.cfd
 DOMAIN,truly1-ea4.cfd
@@ -439789,6 +439906,7 @@ DOMAIN,truly2-nemo44.cfd
 DOMAIN,truly2-neque0.cfd
 DOMAIN,truly2-nesciunt80.cfd
 DOMAIN,truly2-nihil39.cfd
+DOMAIN,truly2-nisi3.cfd
 DOMAIN,truly2-nobis15.cfd
 DOMAIN,truly2-nobis74.cfd
 DOMAIN,truly2-nulla77.cfd
@@ -440125,6 +440243,7 @@ DOMAIN,truly5-ipsa44.cfd
 DOMAIN,truly5-ipsa63.cfd
 DOMAIN,truly5-iste9.cfd
 DOMAIN,truly5-itaque9.cfd
+DOMAIN,truly5-iure72.cfd
 DOMAIN,truly5-laboriosam63.cfd
 DOMAIN,truly5-laboriosam92.cfd
 DOMAIN,truly5-laborum72.cfd
@@ -440194,8 +440313,12 @@ DOMAIN,truly6-accusantium11.cfd
 DOMAIN,truly6-accusantium52.cfd
 DOMAIN,truly6-adipisci26.cfd
 DOMAIN,truly6-adipisci96.cfd
+DOMAIN,truly6-amet29.cfd
 DOMAIN,truly6-animi77.cfd
+DOMAIN,truly6-aperiam31.cfd
 DOMAIN,truly6-asperiores66.cfd
+DOMAIN,truly6-aut11.cfd
+DOMAIN,truly6-aut16.cfd
 DOMAIN,truly6-aut36.cfd
 DOMAIN,truly6-aut8.cfd
 DOMAIN,truly6-aut98.cfd
@@ -440335,8 +440458,10 @@ DOMAIN,truly7-dolor44.cfd
 DOMAIN,truly7-dolor89.cfd
 DOMAIN,truly7-dolore33.cfd
 DOMAIN,truly7-dolore8.cfd
+DOMAIN,truly7-dolorem1.cfd
 DOMAIN,truly7-doloribus18.cfd
 DOMAIN,truly7-earum0.cfd
+DOMAIN,truly7-eligendi64.cfd
 DOMAIN,truly7-esse96.cfd
 DOMAIN,truly7-est13.cfd
 DOMAIN,truly7-est27.cfd
@@ -440348,6 +440473,7 @@ DOMAIN,truly7-et88.cfd
 DOMAIN,truly7-eum85.cfd
 DOMAIN,truly7-eveniet53.cfd
 DOMAIN,truly7-eveniet87.cfd
+DOMAIN,truly7-eveniet90.cfd
 DOMAIN,truly7-excepturi97.cfd
 DOMAIN,truly7-expedita69.cfd
 DOMAIN,truly7-fugit26.cfd
@@ -440366,6 +440492,7 @@ DOMAIN,truly7-laborum93.cfd
 DOMAIN,truly7-laudantium66.cfd
 DOMAIN,truly7-libero73.cfd
 DOMAIN,truly7-maiores84.cfd
+DOMAIN,truly7-maxime48.cfd
 DOMAIN,truly7-maxime50.cfd
 DOMAIN,truly7-molestiae28.cfd
 DOMAIN,truly7-molestiae31.cfd
@@ -440396,6 +440523,7 @@ DOMAIN,truly7-qui48.cfd
 DOMAIN,truly7-qui99.cfd
 DOMAIN,truly7-quia25.cfd
 DOMAIN,truly7-quia46.cfd
+DOMAIN,truly7-quia57.cfd
 DOMAIN,truly7-quia69.cfd
 DOMAIN,truly7-quibusdam26.cfd
 DOMAIN,truly7-quis97.cfd
@@ -440440,6 +440568,7 @@ DOMAIN,truly8-ad24.cfd
 DOMAIN,truly8-adipisci15.cfd
 DOMAIN,truly8-adipisci85.cfd
 DOMAIN,truly8-alias34.cfd
+DOMAIN,truly8-amet52.cfd
 DOMAIN,truly8-animi13.cfd
 DOMAIN,truly8-aperiam27.cfd
 DOMAIN,truly8-aspernatur57.cfd
@@ -440488,6 +440617,7 @@ DOMAIN,truly8-expedita47.cfd
 DOMAIN,truly8-explicabo4.cfd
 DOMAIN,truly8-explicabo7.cfd
 DOMAIN,truly8-facilis10.cfd
+DOMAIN,truly8-hic62.cfd
 DOMAIN,truly8-illo35.cfd
 DOMAIN,truly8-illum97.cfd
 DOMAIN,truly8-impedit84.cfd
@@ -446476,6 +446606,7 @@ DOMAIN,uniqlofrancesoldes.fr
 DOMAIN,uniqloparis.fr
 DOMAIN,uniqloparisfrance.fr
 DOMAIN,uniqlopoland.com
+DOMAIN,uniqlopolska.com.pl
 DOMAIN,uniqlos.fr
 DOMAIN,uniqlosfrance.fr
 DOMAIN,uniqlospolska.pl
@@ -451624,6 +451755,7 @@ DOMAIN,vantrelo.online
 DOMAIN,vantruvia-ia.com
 DOMAIN,vanttrace80.site
 DOMAIN,vantyres.net
+DOMAIN,vanuzeutehi.autos
 DOMAIN,vanward-zz.com
 DOMAIN,vanzureqio.shop
 DOMAIN,vaorbimint.site
@@ -460454,6 +460586,7 @@ DOMAIN,vivodemisrentas.net
 DOMAIN,vivodom.shop
 DOMAIN,vivodompp.shop
 DOMAIN,vivofeliz.net
+DOMAIN,vivofondatura.shop
 DOMAIN,vivofondaturatrade.com
 DOMAIN,vivofoot-online.top
 DOMAIN,vivolucrancia.com
@@ -466770,6 +466903,7 @@ DOMAIN,webapp.uat.test.sparebank1.no
 DOMAIN,webappanf9asygsiodg342sdhg.ccwu.cc
 DOMAIN,webappaseurecaccntsb893hgsfdg.hjdu45ydgfgkj46yd.com
 DOMAIN,webapple.fr
+DOMAIN,webappmanagers.kbit-tech.es
 DOMAIN,webapps.leasing.com
 DOMAIN,webappsecureaacntsbk3jf9h4ksfdh4.bostoncareercounselor.com
 DOMAIN,webappsecureacng03jsdflkh34w.churchinroodepoort.co.za
@@ -469001,6 +469135,7 @@ DOMAIN,whitecastle.122.2o7.net
 DOMAIN,whiteclick.biz
 DOMAIN,whitecliffcasino.fr
 DOMAIN,whitecoatmarketing.online
+DOMAIN,whitecross-ai.com
 DOMAIN,whitecultureddiamond.com
 DOMAIN,whiteenamel.fr
 DOMAIN,whitefish.antonopoulos-stores.gr
@@ -473519,7 +473654,6 @@ DOMAIN,www.25403.eu.cc
 DOMAIN,www.25642.eu.cc
 DOMAIN,www.259572.com
 DOMAIN,www.25vulkanvegas.com
-DOMAIN,www.260090.eu.cc
 DOMAIN,www.2607.cn
 DOMAIN,www.261919.eu.cc
 DOMAIN,www.26vulkanvegas.com
@@ -473712,7 +473846,6 @@ DOMAIN,www.51.la
 DOMAIN,www.518e7aad77.displus.online
 DOMAIN,www.52-detailsventure.com
 DOMAIN,www.5241.it
-DOMAIN,www.526754.eu.cc
 DOMAIN,www.529collegesaving.com
 DOMAIN,www.52data-venture.com
 DOMAIN,www.541298.eu.cc
@@ -473749,7 +473882,6 @@ DOMAIN,www.622668.eu.cc
 DOMAIN,www.626515.eu.cc
 DOMAIN,www.62ad.com
 DOMAIN,www.632156.eu.cc
-DOMAIN,www.640002.eu.cc
 DOMAIN,www.643p9r.globkar.pl
 DOMAIN,www.649872.eu.cc
 DOMAIN,www.654882.eu.cc
@@ -474726,6 +474858,7 @@ DOMAIN,www.airportsys.com
 DOMAIN,www.airportte.top
 DOMAIN,www.airup-pl.com
 DOMAIN,www.airuppoland.com
+DOMAIN,www.airuppolska-pl.com
 DOMAIN,www.airybotsh.pro
 DOMAIN,www.airypathsq.name
 DOMAIN,www.aisha-khadija.blogspot.com
@@ -474755,6 +474888,7 @@ DOMAIN,www.aivestor.click
 DOMAIN,www.aivestor.digital
 DOMAIN,www.aivito-ai.net
 DOMAIN,www.aizdiharai.sbs
+DOMAIN,www.aizzadomes.casa
 DOMAIN,www.ajalis.com
 DOMAIN,www.ajansyenimedya.com
 DOMAIN,www.ajkzd9h.com
@@ -477320,6 +477454,7 @@ DOMAIN,www.alvorixtinhoz.net
 DOMAIN,www.alzario-fintrixia.shop
 DOMAIN,www.alzariofintrixia.shop
 DOMAIN,www.alzavalia.net
+DOMAIN,www.alzora-invyra-digital.pages.dev
 DOMAIN,www.am0r0usadv6ntures.sbs
 DOMAIN,www.amanahcapitalai.digital
 DOMAIN,www.amanoustduadic.space
@@ -477973,6 +478108,7 @@ DOMAIN,www.aster-capitex.org
 DOMAIN,www.astercapitex.org
 DOMAIN,www.asterophic.casa
 DOMAIN,www.asterplaud.casa
+DOMAIN,www.astigammir.casa
 DOMAIN,www.astoqweria.shop
 DOMAIN,www.astorcapitalwick.digital
 DOMAIN,www.astraaicapital-pro.pages.dev
@@ -478484,6 +478620,7 @@ DOMAIN,www.azovona.com
 DOMAIN,www.azsxcty.bond
 DOMAIN,www.aztecacapitaltech-com.pages.dev
 DOMAIN,www.azulerie.it
+DOMAIN,www.azureinvestmarksoftware-digital.pages.dev
 DOMAIN,www.azurephinrezza.digital
 DOMAIN,www.azureus.es
 DOMAIN,www.azurfinrezza.digital
@@ -478881,6 +479018,7 @@ DOMAIN,www.berryen.com
 DOMAIN,www.bertchou.com
 DOMAIN,www.berumi.shop
 DOMAIN,www.beruttpyrt.weebly.com
+DOMAIN,www.besalouleve.autos
 DOMAIN,www.beserka.bond
 DOMAIN,www.beshadisau.casa
 DOMAIN,www.besocial.online
@@ -479047,6 +479185,7 @@ DOMAIN,www.biomabaseb.casa
 DOMAIN,www.bioslimin.pl
 DOMAIN,www.biosynastr.casa
 DOMAIN,www.biozium.com
+DOMAIN,www.bipenschoo.casa
 DOMAIN,www.biphic.com
 DOMAIN,www.birchaccengtcart.shop
 DOMAIN,www.birchcojrner.shop
@@ -479541,6 +479680,7 @@ DOMAIN,www.bosepoland-pl.com
 DOMAIN,www.bosepoland.pl
 DOMAIN,www.bosepolska.pl
 DOMAIN,www.bosespeakerpolska.com
+DOMAIN,www.bosoniyjego.autos
 DOMAIN,www.bosquerendorio.shop
 DOMAIN,www.bosquerendoriosoft.click
 DOMAIN,www.bosquevalorio.shop
@@ -480511,6 +480651,7 @@ DOMAIN,www.captorveno.digital
 DOMAIN,www.captorveno.it
 DOMAIN,www.captraderki.net
 DOMAIN,www.capturedcovers.com
+DOMAIN,www.capyluitysa.autos
 DOMAIN,www.caramail.com
 DOMAIN,www.carambaba.com
 DOMAIN,www.caraminorg.casa
@@ -480524,6 +480665,7 @@ DOMAIN,www.care5alea.com
 DOMAIN,www.carechiro.top
 DOMAIN,www.careertake.com
 DOMAIN,www.carehigher.com
+DOMAIN,www.caresoftware-digital.pages.dev
 DOMAIN,www.caribpsych.casa
 DOMAIN,www.carmine-brogue.shop
 DOMAIN,www.carmine-caftan.shop
@@ -480672,6 +480814,7 @@ DOMAIN,www.cdn.taboola.com
 DOMAIN,www.cdn4ads.com
 DOMAIN,www.cdp.asia
 DOMAIN,www.cdpa.pl
+DOMAIN,www.cdtgr.shop
 DOMAIN,www.ce.wielkanagroda.com
 DOMAIN,www.ce.wielkaniespodzianka.pl
 DOMAIN,www.ce.winfreetoday.com
@@ -480695,6 +480838,7 @@ DOMAIN,www.cedrovyvynostek.digital
 DOMAIN,www.cefcu-web.com
 DOMAIN,www.cefktl29.cfd
 DOMAIN,www.cejupame.top
+DOMAIN,www.cekityysedu.autos
 DOMAIN,www.celadon-chopine.shop
 DOMAIN,www.celadon-duffel.shop
 DOMAIN,www.celadon-fustian.shop
@@ -480745,12 +480889,16 @@ DOMAIN,www.centrum-aparatow-sluchowych.pl
 DOMAIN,www.centrum-badan.pl
 DOMAIN,www.centrum-medycyny.pl
 DOMAIN,www.centrum-zamowien.pl
+DOMAIN,www.centrum24-pl.cc
+DOMAIN,www.centrum24.cc
 DOMAIN,www.centrum24.erstee.click
 DOMAIN,www.centrum24.erstee.my
 DOMAIN,www.centrum24.erstee.site
 DOMAIN,www.centrum24.erstee.work
+DOMAIN,www.centrum24.logowanie.website
 DOMAIN,www.centrum24.logowanie.work
 DOMAIN,www.centrum24.on-account.online
+DOMAIN,www.centrum24.on-account.solutions
 DOMAIN,www.centrum24.on-login.click
 DOMAIN,www.centrumcyfryzacji.africanparcel.com
 DOMAIN,www.centrummedycyny.pl
@@ -480854,6 +481002,7 @@ DOMAIN,www.chatgptsmart-skillgpt.digital
 DOMAIN,www.chatkakrasnala.pl
 DOMAIN,www.chatprofitsystems.com
 DOMAIN,www.chattelance-uk.net
+DOMAIN,www.chbokow.dilkop.cc.cd
 DOMAIN,www.chcksts.lat
 DOMAIN,www.cheap-online-stamp.cast.cc
 DOMAIN,www.check-konto.vercel.app
@@ -481553,6 +481702,7 @@ DOMAIN,www.consolepl.com
 DOMAIN,www.consoleworld24.pl
 DOMAIN,www.consortiuminnovation365.com
 DOMAIN,www.consorziocostacorallina.it
+DOMAIN,www.constnonre.casa
 DOMAIN,www.construfuturo.com.mx
 DOMAIN,www.construmac.com.mx
 DOMAIN,www.consultant-online.ru
@@ -482883,6 +483033,7 @@ DOMAIN,www.dietzens.de
 DOMAIN,www.diffoaggom.casa
 DOMAIN,www.diffuselec.com
 DOMAIN,www.diffusionpub.com
+DOMAIN,www.difydaexypu.autos
 DOMAIN,www.digiaquascr.com
 DOMAIN,www.digimarkt.shop
 DOMAIN,www.digimedia.com
@@ -482917,6 +483068,7 @@ DOMAIN,www.dilusso.com.pl
 DOMAIN,www.dilyauto.com
 DOMAIN,www.dimarsbg.com
 DOMAIN,www.dimisincle.casa
+DOMAIN,www.dimmerlamp.shop
 DOMAIN,www.dinafalda.casa
 DOMAIN,www.dinamanest.casa
 DOMAIN,www.dinamica-montax.click
@@ -482952,6 +483104,7 @@ DOMAIN,www.diotrex.shop
 DOMAIN,www.diperformancetransmissions.com
 DOMAIN,www.dipli.unipa.it
 DOMAIN,www.diptanuinfo.co.cc
+DOMAIN,www.dipuwiutepa.autos
 DOMAIN,www.direct-aws-a1.com
 DOMAIN,www.direct-azr-78.com
 DOMAIN,www.direct-re2.pl
@@ -483007,6 +483160,7 @@ DOMAIN,www.dismedessi.casa
 DOMAIN,www.disney-pluspoland.com
 DOMAIN,www.disney-problemzabonamentem.com
 DOMAIN,www.disney.polskapremium.com
+DOMAIN,www.disney.przedluzeniesubskrypcji.com
 DOMAIN,www.disney.tarjetasanitariaindividual.com
 DOMAIN,www.disneyand.com
 DOMAIN,www.disneyplus.skpravoved.ru
@@ -483305,7 +483459,6 @@ DOMAIN,www.dnlvisp.eu.cc
 DOMAIN,www.dnlvisq.eu.cc
 DOMAIN,www.dnlvisr.cfd
 DOMAIN,www.dnlvisr.eu.cc
-DOMAIN,www.dnlvist.eu.cc
 DOMAIN,www.dnlvisu.eu.cc
 DOMAIN,www.dnlvisv.cfd
 DOMAIN,www.dnlvisv.eu.cc
@@ -483819,6 +483972,7 @@ DOMAIN,www.dxresults.digital
 DOMAIN,www.dxvntzo.eu.cc
 DOMAIN,www.dybrentetria.shop
 DOMAIN,www.dybvekselheim.net
+DOMAIN,www.dyjedyifuwu.autos
 DOMAIN,www.dymarionkeldovax.pro
 DOMAIN,www.dymista.com.au
 DOMAIN,www.dymor.cfd
@@ -483840,6 +483994,7 @@ DOMAIN,www.dynathexis.shop
 DOMAIN,www.dyskontpl.com
 DOMAIN,www.dyskretna-randka.pl
 DOMAIN,www.dyskretnemezatki.pl
+DOMAIN,www.dywukeonehe.autos
 DOMAIN,www.dz9913.live
 DOMAIN,www.dzekralvu.sbs
 DOMAIN,www.dzien-dobry24h.eu
@@ -484043,6 +484198,7 @@ DOMAIN,www.efthnxy.bond
 DOMAIN,www.efthnzy.bond
 DOMAIN,www.efvrgb12.com
 DOMAIN,www.efygnvoglee.shop
+DOMAIN,www.egghedenom.casa
 DOMAIN,www.egocescara.casa
 DOMAIN,www.egoldenglove.com
 DOMAIN,www.ehufgpp.com
@@ -484347,6 +484503,7 @@ DOMAIN,www.eovstzr.bond
 DOMAIN,www.epargiance.digital
 DOMAIN,www.epargiance.online
 DOMAIN,www.epargiance.site
+DOMAIN,www.epargne.click
 DOMAIN,www.epargnez.adp.ca
 DOMAIN,www.epargniture-ai.net
 DOMAIN,www.epargniture-be.me
@@ -484402,6 +484559,7 @@ DOMAIN,www.equlumapp-ai.org
 DOMAIN,www.equlumappai-br.online
 DOMAIN,www.equlumappai.it
 DOMAIN,www.equlumappai.sbs
+DOMAIN,www.equlumplatform-digital.pages.dev
 DOMAIN,www.ercovnt.bond
 DOMAIN,www.erdeimarvova.pro
 DOMAIN,www.eremogaudio.it
@@ -484446,6 +484604,8 @@ DOMAIN,www.ershoujian.com
 DOMAIN,www.erspan.com
 DOMAIN,www.erst-group.com
 DOMAIN,www.erste-compensation.info
+DOMAIN,www.erste.centrum24-pl.cc
+DOMAIN,www.erste.centrum24.cc
 DOMAIN,www.erste.entregas.forum
 DOMAIN,www.erstecompensation.info
 DOMAIN,www.erstzgv.bond
@@ -484508,6 +484668,7 @@ DOMAIN,www.esrebajas.com
 DOMAIN,www.ess.tis.co.jp
 DOMAIN,www.essaldos.com
 DOMAIN,www.essencia-app.click
+DOMAIN,www.essentials-polska.pl
 DOMAIN,www.essereessenza.it
 DOMAIN,www.essor-compte-lis.blog
 DOMAIN,www.essor-comptelis.net
@@ -484581,6 +484742,7 @@ DOMAIN,www.eu.zooplusclub.com
 DOMAIN,www.eu.zoopluspet.com
 DOMAIN,www.euadoroisso.com.br
 DOMAIN,www.eublackdeals.org
+DOMAIN,www.eucartly.shop
 DOMAIN,www.eudobro.cc
 DOMAIN,www.eue21east.com
 DOMAIN,www.eue27west.com
@@ -484590,8 +484752,10 @@ DOMAIN,www.eulerian.cloud
 DOMAIN,www.eulerian.net
 DOMAIN,www.euleriantech.fr
 DOMAIN,www.euleriantechnologies.fr
+DOMAIN,www.eulmire.com
 DOMAIN,www.eum-appdynamics.com
 DOMAIN,www.eunucniche.casa
+DOMAIN,www.euolasad.shop
 DOMAIN,www.euolliido.shop
 DOMAIN,www.euolzsado.shop
 DOMAIN,www.euosaldl.shop
@@ -484722,6 +484886,7 @@ DOMAIN,www.exactdegr.digital
 DOMAIN,www.exactocreditant.pro
 DOMAIN,www.exactocreditantplatform-com.pages.dev
 DOMAIN,www.exactpharm.com
+DOMAIN,www.exaltpenta.casa
 DOMAIN,www.exambased.com
 DOMAIN,www.examiuzzol.casa
 DOMAIN,www.exaspsolle.casa
@@ -484912,6 +485077,7 @@ DOMAIN,www.fancy-disk-ddda.joannesblankenshipvy6en-142.workers.dev
 DOMAIN,www.fanners.ero-advertising.com
 DOMAIN,www.fanoren-ki.com.de
 DOMAIN,www.fanpages.advanted-setting-help.com
+DOMAIN,www.fardio.shop
 DOMAIN,www.faredione.digital
 DOMAIN,www.fargonixaipro.com
 DOMAIN,www.fargonpozyczki.pl
@@ -484965,6 +485131,7 @@ DOMAIN,www.fathizerox.blogspot.com
 DOMAIN,www.fathomtally.digital
 DOMAIN,www.fatsd0mian.cyou
 DOMAIN,www.faturiq.com
+DOMAIN,www.faucatpay.io.in
 DOMAIN,www.fauvelisse.net
 DOMAIN,www.favicon.com
 DOMAIN,www.fay5lk.animetrafficnet.pics
@@ -485363,6 +485530,7 @@ DOMAIN,www.firenulilikekaxevo.info
 DOMAIN,www.firered.plus.com
 DOMAIN,www.firesidebox.shop
 DOMAIN,www.firesub.pl
+DOMAIN,www.firi-ai.com
 DOMAIN,www.firme-mercaenzo.org
 DOMAIN,www.firme-possanca.cfd
 DOMAIN,www.firme-provecharia.online
@@ -485379,6 +485547,7 @@ DOMAIN,www.firstabudhabibank.shop
 DOMAIN,www.firstclick.pro
 DOMAIN,www.firsttrchfed.com
 DOMAIN,www.firstweb.pl
+DOMAIN,www.firulyumeti.autos
 DOMAIN,www.firxzsn.eu.cc
 DOMAIN,www.fis2.live
 DOMAIN,www.fiscascene.casa
@@ -485469,7 +485638,6 @@ DOMAIN,www.flintfundthorn-gb.online
 DOMAIN,www.flintfundthorn.digital
 DOMAIN,www.flintparcel.com
 DOMAIN,www.flintpotalesup.pro
-DOMAIN,www.flintwillowbasket.shop
 DOMAIN,www.flipplayer.com
 DOMAIN,www.flirtlove.pl
 DOMAIN,www.flirtpolski.com
@@ -485481,6 +485649,7 @@ DOMAIN,www.flomikaren.lat
 DOMAIN,www.flomzyra.shop
 DOMAIN,www.flonskuklus.digital
 DOMAIN,www.floordirekthome.shop
+DOMAIN,www.floorplamp.shop
 DOMAIN,www.flordeitabo.com
 DOMAIN,www.florence.lat
 DOMAIN,www.florezique.click
@@ -485555,6 +485724,7 @@ DOMAIN,www.fogalix-de.net
 DOMAIN,www.fogalix.click
 DOMAIN,www.fogalix.live
 DOMAIN,www.fogsluiceway.com
+DOMAIN,www.foldingrack.shop
 DOMAIN,www.folicerin.pl
 DOMAIN,www.folisin.pl
 DOMAIN,www.folloyu.com
@@ -485756,6 +485926,7 @@ DOMAIN,www.frank-tillanceor.live
 DOMAIN,www.frank-tillanceor.net
 DOMAIN,www.frank-tillanceor.online
 DOMAIN,www.frankcasino-ai.com
+DOMAIN,www.frankdepositvaleapp-digital.pages.dev
 DOMAIN,www.frankdepositvaleapp-system.com
 DOMAIN,www.franklikeme.blogspot.com
 DOMAIN,www.frankmaturevance.net
@@ -486081,6 +486252,7 @@ DOMAIN,www.g2-ike2.netlify.app
 DOMAIN,www.g2afse.com
 DOMAIN,www.g2k8m4x.pics
 DOMAIN,www.g4fjsn.top
+DOMAIN,www.g4kins.com
 DOMAIN,www.g8r2x5b.pics
 DOMAIN,www.g8sj7a.lat
 DOMAIN,www.gabinetnewline.pl
@@ -486256,8 +486428,10 @@ DOMAIN,www.gederalgovernment-ng.net
 DOMAIN,www.gederalgovernment-ng.pro
 DOMAIN,www.gekkstoyou.com
 DOMAIN,www.gekorn.com
+DOMAIN,www.gelaleexuvi.autos
 DOMAIN,www.geld-ryvox-tech.digital
 DOMAIN,www.geldbotai-tech.pro
+DOMAIN,www.geldix-ai-digital.pages.dev
 DOMAIN,www.geldoriofin.digital
 DOMAIN,www.geldrixsurge.click
 DOMAIN,www.geldronai.net
@@ -486290,6 +486464,7 @@ DOMAIN,www.gentleshadeox.pro
 DOMAIN,www.genvixtradev96.click
 DOMAIN,www.geoadserver.com
 DOMAIN,www.geognsilur.casa
+DOMAIN,www.geografiaconlospies.com
 DOMAIN,www.geolocation.performgroup.com
 DOMAIN,www.geometra-bologna.it
 DOMAIN,www.geoplugin.net
@@ -486497,6 +486672,7 @@ DOMAIN,www.globlepoker.com
 DOMAIN,www.globusdate.com
 DOMAIN,www.glopages.ru
 DOMAIN,www.gloraxaurven.shop
+DOMAIN,www.gloriasser.casa
 DOMAIN,www.glosstandard.rest
 DOMAIN,www.glossy-tide-k358tjj.shipstatic.com
 DOMAIN,www.glow-fleet.com
@@ -486656,6 +486832,7 @@ DOMAIN,www.gov-parkingqd.top
 DOMAIN,www.gov-parkingqe.shop
 DOMAIN,www.gov-parkingqp.cyou
 DOMAIN,www.gov-pl.cc
+DOMAIN,www.gov.mobywatel.net
 DOMAIN,www.govasd.top
 DOMAIN,www.govasf.top
 DOMAIN,www.govast.top
@@ -486974,6 +487151,7 @@ DOMAIN,www.hallwaytray.shop
 DOMAIN,www.halodzwonek.pl
 DOMAIN,www.halopozyczka.pl
 DOMAIN,www.halper-sensei.halper-sf.com
+DOMAIN,www.haltrovex-app-xyz.pages.dev
 DOMAIN,www.halvorgewinnki.net
 DOMAIN,www.halyrixai-digital.pages.dev
 DOMAIN,www.halyrixai-system.com
@@ -487014,6 +487192,7 @@ DOMAIN,www.harborbtench.shop
 DOMAIN,www.harborcairn.com
 DOMAIN,www.harbordtable.shop
 DOMAIN,www.harborsdtand.shop
+DOMAIN,www.harborvale.net
 DOMAIN,www.hardlyterrible.bond
 DOMAIN,www.harlvexonqystralixsolution.pro
 DOMAIN,www.harm6stop.com
@@ -487035,6 +487214,7 @@ DOMAIN,www.haspmetope.shop
 DOMAIN,www.hastagnow.sbs
 DOMAIN,www.hata.ero-advertising.com
 DOMAIN,www.hathercirnyqo.pro
+DOMAIN,www.hatment.shop
 DOMAIN,www.hauloot.com
 DOMAIN,www.haulvec.shop
 DOMAIN,www.haustsopra.casa
@@ -487236,6 +487416,7 @@ DOMAIN,www.hilarious-kitsune-73f3c4.netlify.app
 DOMAIN,www.hilltopcurl.shop
 DOMAIN,www.hillyard.shop
 DOMAIN,www.hilygyuhewi.autos
+DOMAIN,www.himelsolution-shop.pages.dev
 DOMAIN,www.himiropekiri.click
 DOMAIN,www.hims1nice.com
 DOMAIN,www.hincore.info
@@ -487374,6 +487555,7 @@ DOMAIN,www.honeybrookcorner.shop
 DOMAIN,www.honeybrookdepot.shop
 DOMAIN,www.honeyhstand.shop
 DOMAIN,www.honeypgerch.shop
+DOMAIN,www.honeytfable.shop
 DOMAIN,www.honghuidachehang.com
 DOMAIN,www.honorstore-tech.shop
 DOMAIN,www.hook6vein.com
@@ -487449,6 +487631,7 @@ DOMAIN,www.howe-icker.shop
 DOMAIN,www.howmanyview.com
 DOMAIN,www.howtocleanacomputervirus.com
 DOMAIN,www.howtotroll.org
+DOMAIN,www.hoydedexnex-xyz.pages.dev
 DOMAIN,www.hoyinvexa-software.pro
 DOMAIN,www.hoymeliving.shop
 DOMAIN,www.hp.myway.com
@@ -487725,6 +487908,7 @@ DOMAIN,www.ifoduraleny.pro
 DOMAIN,www.iframes.us
 DOMAIN,www.igame4free.com
 DOMAIN,www.igameup.com
+DOMAIN,www.igielka-atelier.pl
 DOMAIN,www.igienpatho.casa
 DOMAIN,www.iglero.com
 DOMAIN,www.iglicahossaris.net
@@ -487851,6 +488035,7 @@ DOMAIN,www.impactadvisor.pro
 DOMAIN,www.impagorbit.casa
 DOMAIN,www.impalchink.casa
 DOMAIN,www.imparcleat.casa
+DOMAIN,www.impazlalle.casa
 DOMAIN,www.impecbondm.casa
 DOMAIN,www.imperial-capital.org
 DOMAIN,www.imperio-vectorgpt.com
@@ -487896,6 +488081,7 @@ DOMAIN,www.incentivenetworks2.com
 DOMAIN,www.inceptial.com
 DOMAIN,www.inceyder.weebly.com
 DOMAIN,www.incheck7492.com
+DOMAIN,www.incigrimpe.casa
 DOMAIN,www.inciuinfer.casa
 DOMAIN,www.incliincin.casa
 DOMAIN,www.incline9edge.com
@@ -488027,6 +488213,7 @@ DOMAIN,www.ingabunfro.casa
 DOMAIN,www.ingenuityinsightful-52.com
 DOMAIN,www.inghianglo.casa
 DOMAIN,www.ingobintoz.casa
+DOMAIN,www.ingoldisaf.casa
 DOMAIN,www.ingoztisso.casa
 DOMAIN,www.ingrastire.casa
 DOMAIN,www.ingratorme.casa
@@ -488447,6 +488634,7 @@ DOMAIN,www.ivdora.shop
 DOMAIN,www.ivlapo-xr-platform.com
 DOMAIN,www.ivlapo-xrplatform.com
 DOMAIN,www.ivlapoxrplatformia.com
+DOMAIN,www.ivlask.shop
 DOMAIN,www.ivory-kapitmoor.org
 DOMAIN,www.ivoryandjade.vip
 DOMAIN,www.ivorycourtyard.vip
@@ -488502,6 +488690,7 @@ DOMAIN,www.jaenamaz.contrivermate.com
 DOMAIN,www.jailbsearch.xyz
 DOMAIN,www.jaiuymeschri.shop
 DOMAIN,www.jaiwoaprai.space
+DOMAIN,www.jajejuuzova.autos
 DOMAIN,www.jajeweve.top
 DOMAIN,www.jak-oceniasz.pl
 DOMAIN,www.jakotako.is-best.net
@@ -488549,7 +488738,6 @@ DOMAIN,www.jasny-bitralissolution-com.pages.dev
 DOMAIN,www.jasnybitnex.shop
 DOMAIN,www.jasonwhitefamily.blogspot.com
 DOMAIN,www.jasperwillowshelf.shop
-DOMAIN,www.jasperwillowstore.shop
 DOMAIN,www.jaspiblog.blogspot.com
 DOMAIN,www.jaspspace.eu.cc
 DOMAIN,www.jaster.pl
@@ -488640,6 +488828,7 @@ DOMAIN,www.jkgri43lef.lat
 DOMAIN,www.jlknght.bond
 DOMAIN,www.jmp2click.com
 DOMAIN,www.jmpcapitals.io
+DOMAIN,www.jnbva.dilkop.cc.cd
 DOMAIN,www.jnews5.com
 DOMAIN,www.jnhjf.com
 DOMAIN,www.joaiakapaiker.com
@@ -488742,6 +488931,7 @@ DOMAIN,www.juicy-couture.pl
 DOMAIN,www.juicyads.com
 DOMAIN,www.juisodwerosisdkop.site
 DOMAIN,www.julalova.com
+DOMAIN,www.julaqainyzo.autos
 DOMAIN,www.julianhospacademy.cakedefi.com
 DOMAIN,www.juliasmaksim.blogspot.com
 DOMAIN,www.juliasvoice.org
@@ -488802,9 +488992,11 @@ DOMAIN,www.jvqxzma.top
 DOMAIN,www.jvzoo.com
 DOMAIN,www.jwcifctr.shop
 DOMAIN,www.jxliu.com
+DOMAIN,www.jydywuapegi.autos
 DOMAIN,www.jyfadwv.com
 DOMAIN,www.jynelirakiromer.com
 DOMAIN,www.jynqqpbkvqsac.shop
+DOMAIN,www.jysk-2027sale.top
 DOMAIN,www.jysk-confide.shop
 DOMAIN,www.jysk-deal.shop
 DOMAIN,www.jysk-online.com
@@ -488913,6 +489105,7 @@ DOMAIN,www.kapitwaard.click
 DOMAIN,www.kaplanindex.com
 DOMAIN,www.kapoorautomobile.in
 DOMAIN,www.kappatur.shop
+DOMAIN,www.kapwecs-pro.pages.dev
 DOMAIN,www.karazah.com
 DOMAIN,www.karencupp.com
 DOMAIN,www.karenuvo-ch.site
@@ -489026,6 +489219,7 @@ DOMAIN,www.keepstewary.xyz
 DOMAIN,www.keerieaste.casa
 DOMAIN,www.keet1liod.com
 DOMAIN,www.kefalidraxa.pro
+DOMAIN,www.kehapeocuzu.autos
 DOMAIN,www.kejedola.top
 DOMAIN,www.kejojo.space
 DOMAIN,www.kekidane.digital
@@ -489143,7 +489337,6 @@ DOMAIN,www.kinajkalaoze.forum
 DOMAIN,www.kincena.com
 DOMAIN,www.kinderlernennaehen.de
 DOMAIN,www.kinderstampo.com
-DOMAIN,www.kindlebarrowcorner.shop
 DOMAIN,www.kindlebarrowdepot.shop
 DOMAIN,www.kindlebarrowshelf.shop
 DOMAIN,www.kindlebarrowstore.shop
@@ -489223,6 +489416,7 @@ DOMAIN,www.klaro-fonds.com
 DOMAIN,www.klarofonds-ai.top
 DOMAIN,www.klarofonds.com
 DOMAIN,www.klarofondstech.pro
+DOMAIN,www.klartech-shop.pages.dev
 DOMAIN,www.klarvermento.click
 DOMAIN,www.klarvermogen.click
 DOMAIN,www.klarvermowald.digital
@@ -489272,6 +489466,7 @@ DOMAIN,www.koanakakaikerie.forum
 DOMAIN,www.koapkmobi.com
 DOMAIN,www.koar01.lat
 DOMAIN,www.kobotausa.com
+DOMAIN,www.koceliprojesi.click
 DOMAIN,www.kocfinanc.pro
 DOMAIN,www.kocham-cie.c0.pl
 DOMAIN,www.kocholding-app.digital
@@ -489333,6 +489528,7 @@ DOMAIN,www.kontowppl.my
 DOMAIN,www.kontozazero.digital
 DOMAIN,www.kontozazerowpkobp.biz
 DOMAIN,www.kontrast1.no
+DOMAIN,www.kontrolastosowin.club
 DOMAIN,www.konversation.com
 DOMAIN,www.koopon.pl
 DOMAIN,www.kopalniadrowipol.sbs
@@ -489467,6 +489663,7 @@ DOMAIN,www.kunatrade.digital
 DOMAIN,www.kundensupport-info.de
 DOMAIN,www.kundensupport-mein.de
 DOMAIN,www.kundvisaren.se
+DOMAIN,www.kunyjeibumu.autos
 DOMAIN,www.kup.allegro-lokalni.pl
 DOMAIN,www.kup271.click
 DOMAIN,www.kupione24.lat
@@ -489548,6 +489745,7 @@ DOMAIN,www.lacoste-polska.pl
 DOMAIN,www.lacrecencia.online
 DOMAIN,www.lacrecencia.org
 DOMAIN,www.lacrecencia.shop
+DOMAIN,www.lacrisopra.casa
 DOMAIN,www.lactiadvis.casa
 DOMAIN,www.lactifresh.pl
 DOMAIN,www.lading-rendewoud-ai.com
@@ -489953,6 +490151,7 @@ DOMAIN,www.leztruvin-official.sbs
 DOMAIN,www.leztruvin-platform.com
 DOMAIN,www.leztruvinopinions.com
 DOMAIN,www.leztruvinopinions.pro
+DOMAIN,www.leztruvinresena.shop
 DOMAIN,www.leztruvintradingapp-digital.pages.dev
 DOMAIN,www.lfkocll.eu.cc
 DOMAIN,www.lfkocpp.eu.cc
@@ -489972,6 +490171,7 @@ DOMAIN,www.libanco.com
 DOMAIN,www.libecki.net
 DOMAIN,www.libera-garanera.digital
 DOMAIN,www.libera-garanra.shop
+DOMAIN,www.liberascudorio-xyz.pages.dev
 DOMAIN,www.liberdade-agora.com
 DOMAIN,www.liberdade-agora.net
 DOMAIN,www.liberdadeagora.win
@@ -490039,6 +490239,7 @@ DOMAIN,www.lihuancapital.shop
 DOMAIN,www.lihuanliuzi.club
 DOMAIN,www.liidrqurodvp.shop
 DOMAIN,www.lijit.com
+DOMAIN,www.likelspand.casa
 DOMAIN,www.likeportal.com
 DOMAIN,www.likespike.com
 DOMAIN,www.likethis.mbosoft.com
@@ -490316,6 +490517,7 @@ DOMAIN,www.login-c.net
 DOMAIN,www.login-easypark-app.stackstaging.com
 DOMAIN,www.login-ipkobiznes.pl
 DOMAIN,www.login-wp-konto.wasmer.app
+DOMAIN,www.login.centrum24-pl.cc
 DOMAIN,www.loginfacebooklogin.blogspot.com
 DOMAIN,www.loginhunter.com
 DOMAIN,www.loginserverstate.orders-prime.pro
@@ -490403,6 +490605,7 @@ DOMAIN,www.lorncreditvale-ng.live
 DOMAIN,www.lorncreditvale-ng.online
 DOMAIN,www.lorncreditvale.pro
 DOMAIN,www.lornextrade.click
+DOMAIN,www.lornumerique.click
 DOMAIN,www.lorrascalt.casa
 DOMAIN,www.lorventorassium.digital
 DOMAIN,www.lorvexian.shop
@@ -490622,6 +490825,7 @@ DOMAIN,www.lumetrixai-tech.com
 DOMAIN,www.lumezance.net
 DOMAIN,www.lumiaalpha.digital
 DOMAIN,www.lumiant-quant.net
+DOMAIN,www.lumiertech-shop.pages.dev
 DOMAIN,www.luminadeco.live
 DOMAIN,www.luminaqwood.shop
 DOMAIN,www.luminar-estrategias.com
@@ -490909,6 +491113,7 @@ DOMAIN,www.mammut-outlet.pl
 DOMAIN,www.mammut-polska.pl
 DOMAIN,www.mammutshop.top
 DOMAIN,www.manageaacntswebappad02j0hg03psdfg.robynmjackson.com
+DOMAIN,www.manageaccntswnsdg9lksd.webappahnsdg9jo3jsfdh3sdg.cc.cd
 DOMAIN,www.managewebapapnsdgy9o2sdg.webapaphsdg89y39osdhg3.cc.cd
 DOMAIN,www.managewebappansdg90u3sdg.webappansd90gyulksdg.cc.cd
 DOMAIN,www.managirate.casa
@@ -491132,6 +491337,7 @@ DOMAIN,www.meblesxtudio.shop
 DOMAIN,www.mebleviva.shop
 DOMAIN,www.meblo-branie.com
 DOMAIN,www.mebloplus.com
+DOMAIN,www.mecacayjyte.autos
 DOMAIN,www.mechaonik.nsx.pl
 DOMAIN,www.mechastore.com.pl
 DOMAIN,www.mecz.ujm.pl
@@ -491532,6 +491738,7 @@ DOMAIN,www.mistyvalleyhub.com
 DOMAIN,www.misuqyewefe.autos
 DOMAIN,www.mita-atsuko.com
 DOMAIN,www.mitinipl.com
+DOMAIN,www.mitisuegado.autos
 DOMAIN,www.mitomacoun.casa
 DOMAIN,www.mitririfum.casa
 DOMAIN,www.mivofara.shop
@@ -492047,6 +492254,7 @@ DOMAIN,www.mylegacyalphagpt.com
 DOMAIN,www.mylegacyalphagpt.net
 DOMAIN,www.mylegacyalphagpt.org
 DOMAIN,www.mylifetoperfection.blogspot.com
+DOMAIN,www.mylihiaqisy.autos
 DOMAIN,www.mylike.co.uk
 DOMAIN,www.mylivejasmin.org
 DOMAIN,www.mylottoadserv.com
@@ -492308,6 +492516,7 @@ DOMAIN,www.negativesphere.com
 DOMAIN,www.negatoneri.casa
 DOMAIN,www.negociacaoia.click
 DOMAIN,www.negocianteai.digital
+DOMAIN,www.negociantesystem-shop.pages.dev
 DOMAIN,www.negoziatura-it.org
 DOMAIN,www.negoziatura.pro
 DOMAIN,www.negoziaturasystem.shop
@@ -492341,6 +492550,7 @@ DOMAIN,www.neratoshiku.cc
 DOMAIN,www.neratoshiku.digital
 DOMAIN,www.nerdynator-ai.com
 DOMAIN,www.nerdynatorv2.net
+DOMAIN,www.neregconst.casa
 DOMAIN,www.nerfeiidsjsdksdlopower.com
 DOMAIN,www.nerodavolasicilia.it
 DOMAIN,www.neronixexilo8.click
@@ -492362,6 +492572,7 @@ DOMAIN,www.nestscape.com
 DOMAIN,www.nestwooddhome.shop
 DOMAIN,www.nestwoodgfurnish.shop
 DOMAIN,www.neszmely.eu
+DOMAIN,www.net-actifvillepro-xyz.pages.dev
 DOMAIN,www.net-olx.unlimited-click.shop
 DOMAIN,www.net-rowdex.com
 DOMAIN,www.net.asambeauty.com
@@ -492568,6 +492779,7 @@ DOMAIN,www.nicemice.cf
 DOMAIN,www.niceway-system.click
 DOMAIN,www.nichehuset.dk
 DOMAIN,www.nicholasbpetrarca.shop
+DOMAIN,www.nicoddialo.casa
 DOMAIN,www.nicolosi.pl
 DOMAIN,www.nidazornica.info
 DOMAIN,www.nidio-rendomio.live
@@ -492713,6 +492925,7 @@ DOMAIN,www.nonclborac.casa
 DOMAIN,www.noncupermi.casa
 DOMAIN,www.nondeserba.casa
 DOMAIN,www.nondobagor.casa
+DOMAIN,www.nonprincar.casa
 DOMAIN,www.nonstopvideos.pl
 DOMAIN,www.nonthanten.casa
 DOMAIN,www.nontrargui.casa
@@ -492961,6 +493174,7 @@ DOMAIN,www.npiofrpfuqa.digital
 DOMAIN,www.npttech.com
 DOMAIN,www.nqjtqrvq.shop
 DOMAIN,www.nqslmtuswqdz.com
+DOMAIN,www.nqyjm.com
 DOMAIN,www.nr-2393579344473294558.sbs
 DOMAIN,www.nr-23935793473294558.sbs
 DOMAIN,www.nr3nwr.noravelixtra.online
@@ -492978,6 +493192,7 @@ DOMAIN,www.nrstzky.hair
 DOMAIN,www.nrstzky.sbs
 DOMAIN,www.nruesidoajsdjaodokadso.site
 DOMAIN,www.nsabiu.myshoplaza.com
+DOMAIN,www.nsalai.com
 DOMAIN,www.nsdtrzx.bond
 DOMAIN,www.nsolvixcloud.com
 DOMAIN,www.nsportonlinetelewizja.blogspot.com
@@ -494229,7 +494444,6 @@ DOMAIN,www.orage-invionsoftware.com
 DOMAIN,www.orageinvion.click
 DOMAIN,www.oragetrustault.net
 DOMAIN,www.oragetrustault.win
-DOMAIN,www.oralarga.com
 DOMAIN,www.oralse.ca
 DOMAIN,www.oralse.cx
 DOMAIN,www.orange-finansow-polska.net
@@ -494423,6 +494637,7 @@ DOMAIN,www.otrzymaj.online
 DOMAIN,www.otsserver.com
 DOMAIN,www.ottavdeute.casa
 DOMAIN,www.otterparadox.com
+DOMAIN,www.ottimaitaliaai.digital
 DOMAIN,www.otto.store-google-play.com
 DOMAIN,www.otto5loki.com
 DOMAIN,www.ottomanexportco.com
@@ -494570,7 +494785,6 @@ DOMAIN,www.pages.share-html.com
 DOMAIN,www.pageset.net
 DOMAIN,www.pagesset.com
 DOMAIN,www.pagibigfundservicers.com
-DOMAIN,www.paginalume.com
 DOMAIN,www.paginas.site
 DOMAIN,www.pagorekfinora-solution.com
 DOMAIN,www.paidsecure.com
@@ -494860,6 +495074,7 @@ DOMAIN,www.pellerio-ai.net
 DOMAIN,www.pellerioai.org
 DOMAIN,www.pellet-holtz.pl
 DOMAIN,www.pelnorast.uk
+DOMAIN,www.peluxivopiniones.pro
 DOMAIN,www.peluxivresena.pro
 DOMAIN,www.pemex-invest.net
 DOMAIN,www.pemex.digital
@@ -495228,6 +495443,7 @@ DOMAIN,www.pijlerrendemio.org
 DOMAIN,www.pijlerrendemio.pro
 DOMAIN,www.pikaczywpolsce.shop
 DOMAIN,www.pikantneprzygody.com
+DOMAIN,www.pilejeagiqe.autos
 DOMAIN,www.pilicaglos.top
 DOMAIN,www.pilicaszlak.top
 DOMAIN,www.pilier-finward.shop
@@ -495341,6 +495557,7 @@ DOMAIN,www.pixum-ai-software-digital.pages.dev
 DOMAIN,www.pixum-ai.org
 DOMAIN,www.pizzarewal.pl
 DOMAIN,www.pizzirelat.casa
+DOMAIN,www.pizzoautod.casa
 DOMAIN,www.pjlskabitradexengine.pro
 DOMAIN,www.pko-bank-poland-casino-legal-play-market.lucky-stors-premium.net
 DOMAIN,www.pko-bank-poland.bonus-stores-games.net
@@ -495353,6 +495570,7 @@ DOMAIN,www.pl-01726022365.icu
 DOMAIN,www.pl-019622056.icu
 DOMAIN,www.pl-0196336.icu
 DOMAIN,www.pl-019765.cfd
+DOMAIN,www.pl-0939833.icu
 DOMAIN,www.pl-0ferta01600725.cfd
 DOMAIN,www.pl-0ferta01962.cfd
 DOMAIN,www.pl-1020767.icu
@@ -496000,6 +496218,7 @@ DOMAIN,www.pogotowie-24h.org.pl
 DOMAIN,www.pointclicktrack.com
 DOMAIN,www.pointdriver.click
 DOMAIN,www.pointdriver.one
+DOMAIN,www.pointegaranialplateforme.digital
 DOMAIN,www.poiuy12.com
 DOMAIN,www.pojuamqy.shop
 DOMAIN,www.pokemonporno.com
@@ -496688,6 +496907,7 @@ DOMAIN,www.prumoquinhenca-pt.org
 DOMAIN,www.prumoquinhenca.digital
 DOMAIN,www.pruszkow2019.pl
 DOMAIN,www.przecenione.shop
+DOMAIN,www.przedluzeniesubskrypcji.com
 DOMAIN,www.przedszkolebaranowo.pl
 DOMAIN,www.przedszkoleszkrab.pl
 DOMAIN,www.przemek.sbs
@@ -497115,6 +497335,7 @@ DOMAIN,www.quantum-app-system.com
 DOMAIN,www.quantum-elite.cfd
 DOMAIN,www.quantum-f7a26.web.app
 DOMAIN,www.quantum-kapitode.it
+DOMAIN,www.quantum-matrix-click.pages.dev
 DOMAIN,www.quantum-popkingfamily.digital
 DOMAIN,www.quantum-rise.pro
 DOMAIN,www.quantum-trade-ai.net
@@ -497134,6 +497355,7 @@ DOMAIN,www.quantumaiplatformza.com
 DOMAIN,www.quantumaisystem-tech.digital
 DOMAIN,www.quantumaitech.digital
 DOMAIN,www.quantumaitechnology.pro
+DOMAIN,www.quantumautotrading.com
 DOMAIN,www.quantumbase.shop
 DOMAIN,www.quantumchiplet.digital
 DOMAIN,www.quantumcode.info
@@ -497453,6 +497675,7 @@ DOMAIN,www.rate2self.com
 DOMAIN,www.rate8deny.com
 DOMAIN,www.ratheimmuc.casa
 DOMAIN,www.rattasopir.casa
+DOMAIN,www.rattlrigal.casa
 DOMAIN,www.ratuwo.top
 DOMAIN,www.raudacuotalencia.net
 DOMAIN,www.raulccantu.shop
@@ -497778,6 +498001,7 @@ DOMAIN,www.rentedalhage-no.com
 DOMAIN,www.rentedalhage.com
 DOMAIN,www.rentektoplatform.pro
 DOMAIN,www.rentelucavieplatform.click
+DOMAIN,www.rentemond-xyz.pages.dev
 DOMAIN,www.renteri-chance.digital
 DOMAIN,www.renterichance.digital
 DOMAIN,www.rentevikgullaheim.net
@@ -497984,6 +498208,7 @@ DOMAIN,www.riddlemestary.pro
 DOMAIN,www.ridefkenlo.casa
 DOMAIN,www.ridgario.com
 DOMAIN,www.ridgelinebondvale-digital.pages.dev
+DOMAIN,www.rielepachy.casa
 DOMAIN,www.rifiariass.casa
 DOMAIN,www.rifrorimbr.casa
 DOMAIN,www.rifruplast.casa
@@ -498083,13 +498308,13 @@ DOMAIN,www.ristericon.casa
 DOMAIN,www.ristorante53.it
 DOMAIN,www.ristorantebiri.it
 DOMAIN,www.ristoranteilmedioevo.it
+DOMAIN,www.ristrgnaoku.casa
 DOMAIN,www.ristuprepa.casa
 DOMAIN,www.ritarasses.casa
 DOMAIN,www.ritikhush.com
 DOMAIN,www.ritmocripto24.com
 DOMAIN,www.ritmointeligente.pt
 DOMAIN,www.ritmoportrevo-system-com.pages.dev
-DOMAIN,www.ritmosegnale.com
 DOMAIN,www.rituaimmis.casa
 DOMAIN,www.rituals-online.shop
 DOMAIN,www.rituals-outlets.shop
@@ -498101,6 +498326,7 @@ DOMAIN,www.ritualspl.homes
 DOMAIN,www.rituaslnl.sopharmacybg.com
 DOMAIN,www.riurlsepar.casa
 DOMAIN,www.rivadrivenza.pro
+DOMAIN,www.rivafthna.shop
 DOMAIN,www.rivaledent.casa
 DOMAIN,www.rivaprosivo.click
 DOMAIN,www.rivaprosivo.pro
@@ -498110,6 +498336,7 @@ DOMAIN,www.riven-trust.my
 DOMAIN,www.rivenautop.casa
 DOMAIN,www.rivencairos-uk.com
 DOMAIN,www.rivencairos.digital
+DOMAIN,www.rivenigrom.casa
 DOMAIN,www.riverbed.pl
 DOMAIN,www.rivereroga.casa
 DOMAIN,www.rivernbeta.top
@@ -498599,6 +498826,7 @@ DOMAIN,www.santemama.com
 DOMAIN,www.santenergy.pt
 DOMAIN,www.santik.shop
 DOMAIN,www.santitraba.casa
+DOMAIN,www.santixai-click.pages.dev
 DOMAIN,www.santone.shop
 DOMAIN,www.sanzew.top
 DOMAIN,www.sanzornica.pro
@@ -498682,7 +498910,9 @@ DOMAIN,www.sazavprofitnik-digital.pages.dev
 DOMAIN,www.sazperi.digital
 DOMAIN,www.sbaglricon.casa
 DOMAIN,www.sbaiachann.casa
+DOMAIN,www.sbancvalor.casa
 DOMAIN,www.sbaranegli.casa
+DOMAIN,www.sbardcanto.casa
 DOMAIN,www.sbavaprede.casa
 DOMAIN,www.sbbanalytics.com
 DOMAIN,www.sbbanner.com
@@ -498741,6 +498971,7 @@ DOMAIN,www.schwarz-apex.pro
 DOMAIN,www.schwarzapex.com
 DOMAIN,www.schwarzapexapp.com
 DOMAIN,www.schwule-boys-nackt.cxa.de
+DOMAIN,www.sciabmando.casa
 DOMAIN,www.science.dunnhumby.com
 DOMAIN,www.scienceaaas.org
 DOMAIN,www.sciopdiano.casa
@@ -498835,7 +499066,6 @@ DOMAIN,www.searchwe.com
 DOMAIN,www.seat6worn.com
 DOMAIN,www.seatac15.com
 DOMAIN,www.sebastian.disnyplsfk.pl
-DOMAIN,www.sebastian.world-displus4k-hdr.cfd
 DOMAIN,www.sebastian.zfakinfo23.pl
 DOMAIN,www.sebcotrk.com
 DOMAIN,www.secoaavila.com
@@ -499089,6 +499319,7 @@ DOMAIN,www.sforbleti.casa
 DOMAIN,www.sfornwusnu.casa
 DOMAIN,www.sfpbskop.shop
 DOMAIN,www.sfragimbas.casa
+DOMAIN,www.sfrecastro.casa
 DOMAIN,www.sfreninfer.casa
 DOMAIN,www.sfromiledra-ai.org
 DOMAIN,www.sfrucdicor.casa
@@ -499098,6 +499329,7 @@ DOMAIN,www.sgangdasym.casa
 DOMAIN,www.sgomedimen.casa
 DOMAIN,www.sgotsuit.com
 DOMAIN,www.sgozzsciol.casa
+DOMAIN,www.sgranbozzo.casa
 DOMAIN,www.sgraturedi.casa
 DOMAIN,www.sgravriacc.casa
 DOMAIN,www.sgtwilko.f9.co.uk
@@ -499958,6 +500190,7 @@ DOMAIN,www.spicypromo10.sbs
 DOMAIN,www.spiderbait.com
 DOMAIN,www.spiderinternational.digital
 DOMAIN,www.spiegassop.casa
+DOMAIN,www.spiegcatto.casa
 DOMAIN,www.spiegreleg.casa
 DOMAIN,www.spike-cormaxpro.com
 DOMAIN,www.spike-daypro2u.com
@@ -500082,6 +500315,7 @@ DOMAIN,www.sqdaili.com
 DOMAIN,www.square-king-e335.mathildegregorio486t5b2-499.workers.dev
 DOMAIN,www.square-silence-0618.sonnielamb06voe-39b.workers.dev
 DOMAIN,www.square-space-ssl.kilwalolo.co.uk
+DOMAIN,www.square-ssl-space.olilodik.co.uk
 DOMAIN,www.squareglobal.org
 DOMAIN,www.squarurlat.casa
 DOMAIN,www.squinabbot.casa
@@ -500265,6 +500499,7 @@ DOMAIN,www.stayingbedverifustay432gust.com
 DOMAIN,www.staypuglia.com
 DOMAIN,www.stckfxequity.shop
 DOMAIN,www.steadfast-mintera.live
+DOMAIN,www.steadfastinvestment.net
 DOMAIN,www.steadfastinvestment.pro
 DOMAIN,www.steadfastmintera.click
 DOMAIN,www.steadvestor.co
@@ -500315,6 +500550,7 @@ DOMAIN,www.sterkpandewelvatie.xyz
 DOMAIN,www.sterkpandwelvatie-invst.live
 DOMAIN,www.sterkpandwelvatie.net
 DOMAIN,www.sterkpandwelvatie.vip
+DOMAIN,www.sterlingcapitalhp.net
 DOMAIN,www.sterlingcapitalhp.shop
 DOMAIN,www.sterlingcrestmarkets.shop
 DOMAIN,www.sterlingdigital-investments.digital
@@ -500507,6 +500743,7 @@ DOMAIN,www.sudokuwhiz.com
 DOMAIN,www.sufragonza-ar.com
 DOMAIN,www.sufragonza.org
 DOMAIN,www.sugh8yami.com
+DOMAIN,www.suhygoyjibi.autos
 DOMAIN,www.suishinportex.digital
 DOMAIN,www.suitcasestore.shop
 DOMAIN,www.sukces.pl
@@ -500624,6 +500861,7 @@ DOMAIN,www.suteburutore.pro
 DOMAIN,www.suunto2026.live
 DOMAIN,www.suuntos.pl
 DOMAIN,www.svagausola.casa
+DOMAIN,www.svanswild.com
 DOMAIN,www.svapteirisengine.digital
 DOMAIN,www.svarkon.ru
 DOMAIN,www.svenelacin.casa
@@ -501212,6 +501450,7 @@ DOMAIN,www.testo.5v.pl
 DOMAIN,www.testolan.pl
 DOMAIN,www.testony.com
 DOMAIN,www.testowanietwojegoiq.blogspot.com
+DOMAIN,www.testportai.pl
 DOMAIN,www.testshablon.pro
 DOMAIN,www.testshop.fwch.pl
 DOMAIN,www.testudisin.casa
@@ -502239,6 +502478,7 @@ DOMAIN,www.truly0-sit68.cfd
 DOMAIN,www.truly0-sit7.cfd
 DOMAIN,www.truly0-temporibus61.cfd
 DOMAIN,www.truly0-tenetur97.cfd
+DOMAIN,www.truly0-ut34.cfd
 DOMAIN,www.truly0-ut61.cfd
 DOMAIN,www.truly0-voluptate32.cfd
 DOMAIN,www.truly0-voluptatem49.cfd
@@ -502262,6 +502502,7 @@ DOMAIN,www.truly1-dolor46.cfd
 DOMAIN,www.truly1-dolor56.cfd
 DOMAIN,www.truly1-dolorem62.cfd
 DOMAIN,www.truly1-dolorum28.cfd
+DOMAIN,www.truly1-dolorum31.cfd
 DOMAIN,www.truly1-ea23.cfd
 DOMAIN,www.truly1-ea47.cfd
 DOMAIN,www.truly1-earum14.cfd
@@ -502381,6 +502622,7 @@ DOMAIN,www.truly2-molestiae43.cfd
 DOMAIN,www.truly2-nemo44.cfd
 DOMAIN,www.truly2-neque0.cfd
 DOMAIN,www.truly2-nesciunt80.cfd
+DOMAIN,www.truly2-nisi3.cfd
 DOMAIN,www.truly2-odit29.cfd
 DOMAIN,www.truly2-omnis98.cfd
 DOMAIN,www.truly2-provident1.cfd
@@ -502592,6 +502834,7 @@ DOMAIN,www.truly5-facilis83.cfd
 DOMAIN,www.truly5-fugit45.cfd
 DOMAIN,www.truly5-ipsa63.cfd
 DOMAIN,www.truly5-iste9.cfd
+DOMAIN,www.truly5-iure72.cfd
 DOMAIN,www.truly5-laborum72.cfd
 DOMAIN,www.truly5-mollitia20.cfd
 DOMAIN,www.truly5-necessitatibus44.cfd
@@ -502635,7 +502878,11 @@ DOMAIN,www.truly5-voluptatibus18.cfd
 DOMAIN,www.truly6-accusantium52.cfd
 DOMAIN,www.truly6-adipisci26.cfd
 DOMAIN,www.truly6-adipisci96.cfd
+DOMAIN,www.truly6-amet29.cfd
+DOMAIN,www.truly6-aperiam31.cfd
 DOMAIN,www.truly6-asperiores66.cfd
+DOMAIN,www.truly6-aut11.cfd
+DOMAIN,www.truly6-aut16.cfd
 DOMAIN,www.truly6-aut36.cfd
 DOMAIN,www.truly6-aut98.cfd
 DOMAIN,www.truly6-consectetur2.cfd
@@ -502729,7 +502976,9 @@ DOMAIN,www.truly7-debitis1.cfd
 DOMAIN,www.truly7-dicta61.cfd
 DOMAIN,www.truly7-dolore33.cfd
 DOMAIN,www.truly7-dolore8.cfd
+DOMAIN,www.truly7-dolorem1.cfd
 DOMAIN,www.truly7-doloribus18.cfd
+DOMAIN,www.truly7-eligendi64.cfd
 DOMAIN,www.truly7-esse96.cfd
 DOMAIN,www.truly7-est13.cfd
 DOMAIN,www.truly7-et42.cfd
@@ -502737,6 +502986,7 @@ DOMAIN,www.truly7-et52.cfd
 DOMAIN,www.truly7-et88.cfd
 DOMAIN,www.truly7-eum85.cfd
 DOMAIN,www.truly7-eveniet87.cfd
+DOMAIN,www.truly7-eveniet90.cfd
 DOMAIN,www.truly7-expedita69.cfd
 DOMAIN,www.truly7-fugit26.cfd
 DOMAIN,www.truly7-harum8.cfd
@@ -502748,6 +502998,7 @@ DOMAIN,www.truly7-itaque2.cfd
 DOMAIN,www.truly7-laborum50.cfd
 DOMAIN,www.truly7-laudantium66.cfd
 DOMAIN,www.truly7-libero73.cfd
+DOMAIN,www.truly7-maxime48.cfd
 DOMAIN,www.truly7-maxime50.cfd
 DOMAIN,www.truly7-molestiae31.cfd
 DOMAIN,www.truly7-necessitatibus30.cfd
@@ -502767,6 +503018,7 @@ DOMAIN,www.truly7-qui37.cfd
 DOMAIN,www.truly7-qui48.cfd
 DOMAIN,www.truly7-quia25.cfd
 DOMAIN,www.truly7-quia46.cfd
+DOMAIN,www.truly7-quia57.cfd
 DOMAIN,www.truly7-quia69.cfd
 DOMAIN,www.truly7-quod11.cfd
 DOMAIN,www.truly7-quod87.cfd
@@ -502793,6 +503045,7 @@ DOMAIN,www.truly7-voluptatem90.cfd
 DOMAIN,www.truly8-accusamus6.cfd
 DOMAIN,www.truly8-ad24.cfd
 DOMAIN,www.truly8-adipisci15.cfd
+DOMAIN,www.truly8-amet52.cfd
 DOMAIN,www.truly8-aperiam27.cfd
 DOMAIN,www.truly8-aspernatur57.cfd
 DOMAIN,www.truly8-at3.cfd
@@ -502822,6 +503075,7 @@ DOMAIN,www.truly8-eum53.cfd
 DOMAIN,www.truly8-eveniet9.cfd
 DOMAIN,www.truly8-excepturi15.cfd
 DOMAIN,www.truly8-expedita47.cfd
+DOMAIN,www.truly8-hic62.cfd
 DOMAIN,www.truly8-illum97.cfd
 DOMAIN,www.truly8-impedit84.cfd
 DOMAIN,www.truly8-in97.cfd
@@ -503291,6 +503545,7 @@ DOMAIN,www.uniontradeplatform.pro
 DOMAIN,www.uniprimeinternational.com
 DOMAIN,www.uniqeroyals.com
 DOMAIN,www.uniqlopoland.com
+DOMAIN,www.uniqlopolska.com.pl
 DOMAIN,www.uniqlospolska.pl
 DOMAIN,www.uniqueinternettexasholdempoker.com
 DOMAIN,www.unisport-store.com
@@ -503712,6 +503967,7 @@ DOMAIN,www.vantorocapital.net
 DOMAIN,www.vantotrading.click
 DOMAIN,www.vantotradingsystem.digital
 DOMAIN,www.vantruvia-ia.com
+DOMAIN,www.vanuzeutehi.autos
 DOMAIN,www.varde-ai-apps.com
 DOMAIN,www.varde-avkastdommet.com
 DOMAIN,www.varde-avkastdommet.org
@@ -504690,6 +504946,7 @@ DOMAIN,www.vivo-ai.digital
 DOMAIN,www.vivobarefoot-pl.pl
 DOMAIN,www.vivodompp.shop
 DOMAIN,www.vivofeliz.net
+DOMAIN,www.vivofondatura.shop
 DOMAIN,www.vivofoot-online.top
 DOMAIN,www.vivolucranciapro.com
 DOMAIN,www.vivozebra.pl
@@ -505155,6 +505412,7 @@ DOMAIN,www.webalize.net
 DOMAIN,www.webanalyser.net
 DOMAIN,www.webanalytics-az.acc.fpfis.tech.ec.europa.eu
 DOMAIN,www.webanalytics.europa.eu
+DOMAIN,www.webappmanagers.kbit-tech.es
 DOMAIN,www.webassembly.stream
 DOMAIN,www.webclients.net
 DOMAIN,www.webcompteur.com
@@ -505315,6 +505573,7 @@ DOMAIN,www.whiskeyallys.com
 DOMAIN,www.whiskeywealthclub.com
 DOMAIN,www.white-dock.net
 DOMAIN,www.white-truth-c988.purple-band-a5f9.workers.dev
+DOMAIN,www.whitecross-ai.com
 DOMAIN,www.whitemagic.jp
 DOMAIN,www.whiterock-inmuebles.com
 DOMAIN,www.whiterock.com.pe
@@ -505721,6 +505980,7 @@ DOMAIN,www.xandurevo.shop
 DOMAIN,www.xanhaven.eu.cc
 DOMAIN,www.xapotrade-shop.pages.dev
 DOMAIN,www.xaqzevoruli.com
+DOMAIN,www.xarqelzuvino.site
 DOMAIN,www.xarylo.shop
 DOMAIN,www.xavikdren.net
 DOMAIN,www.xavikdrensolution.digital
@@ -505745,6 +506005,7 @@ DOMAIN,www.xelmuro.com
 DOMAIN,www.xelumi.shop
 DOMAIN,www.xeniadentil.shop
 DOMAIN,www.xenkrupomai-shop.pages.dev
+DOMAIN,www.xenograppa.casa
 DOMAIN,www.xenqoria-ai.net
 DOMAIN,www.xenqoria-it.net
 DOMAIN,www.xentoriqai.com
@@ -505758,6 +506019,7 @@ DOMAIN,www.xiangyiguan.net
 DOMAIN,www.xiexinfu.com
 DOMAIN,www.xindahengfeng.shop
 DOMAIN,www.xinvestmarketsoftware.digital
+DOMAIN,www.xisitaahexy.autos
 DOMAIN,www.xiti.com
 DOMAIN,www.xkcjxkioe.shop
 DOMAIN,www.xkfkjshdkf.shop
@@ -506266,6 +506528,7 @@ DOMAIN,www.zentoravesa.net
 DOMAIN,www.zentorkraft.pro
 DOMAIN,www.zentpadsense.site
 DOMAIN,www.zentrixium.click
+DOMAIN,www.zentrixopiniones.pro
 DOMAIN,www.zentrixresena.com
 DOMAIN,www.zentrixresena.pro
 DOMAIN,www.zenturakisolution.com
@@ -506494,7 +506757,9 @@ DOMAIN,www.zstxcrs.bond
 DOMAIN,www.zubralvexum.shop
 DOMAIN,www.zubralvexumaisolution.digital
 DOMAIN,www.zuccaciyex.digital
+DOMAIN,www.zuguzuowici.autos
 DOMAIN,www.zullacapital.digital
+DOMAIN,www.zulqero.shop
 DOMAIN,www.zumetliultramax.net
 DOMAIN,www.zumodi.com
 DOMAIN,www.zunderquast.com
@@ -506508,6 +506773,7 @@ DOMAIN,www.zurevanto.pro
 DOMAIN,www.zuskanat1veeth.org
 DOMAIN,www.zuvandelo.shop
 DOMAIN,www.zuverink.net
+DOMAIN,www.zuvinaawepu.autos
 DOMAIN,www.zuvtrade.com
 DOMAIN,www.zuxenyojiwa.autos
 DOMAIN,www.zvaklurenatrxai.click
@@ -506527,7 +506793,9 @@ DOMAIN,www.zxcrtsn.cfd
 DOMAIN,www.zxcrtsv.cfd
 DOMAIN,www.zxcvb23.com
 DOMAIN,www.zxsfvdk.bond
+DOMAIN,www.zydopuycexi.autos
 DOMAIN,www.zyfrona-click.pages.dev
+DOMAIN,www.zygiqyowire.autos
 DOMAIN,www.zygosdisfo.casa
 DOMAIN,www.zygozienexe.autos
 DOMAIN,www.zyhniraq.shop
@@ -507984,6 +508252,7 @@ DOMAIN,xarnoxdriveai.digital
 DOMAIN,xarnoxdriveai.net
 DOMAIN,xarnoxdriveai.org
 DOMAIN,xarozazikepuvatamu.life
+DOMAIN,xarqelzuvino.site
 DOMAIN,xarquejauner.com
 DOMAIN,xarujuy.com
 DOMAIN,xarujuy.lovable.app
@@ -508511,6 +508780,7 @@ DOMAIN,xenoforge.site
 DOMAIN,xenogear.blog
 DOMAIN,xenogeneic-moccasin-dl4y4prl-dphx965ijbzs.edgeone.dev
 DOMAIN,xenogovia.site
+DOMAIN,xenograppa.casa
 DOMAIN,xenohub.shop
 DOMAIN,xenojwore.site
 DOMAIN,xenokit.site
@@ -509052,6 +509322,7 @@ DOMAIN,xirvzvywtzhdu.space
 DOMAIN,xis.vipergirls.to
 DOMAIN,xis93ef.help
 DOMAIN,xisinwjwofkom.space
+DOMAIN,xisitaahexy.autos
 DOMAIN,xismhhxnxzfdj.online
 DOMAIN,xiss.ru
 DOMAIN,xisuiji6.com
@@ -518314,6 +518585,7 @@ DOMAIN,zentrixads.com
 DOMAIN,zentrixaiengine.com
 DOMAIN,zentrixapp.digital
 DOMAIN,zentrixium.click
+DOMAIN,zentrixopiniones.pro
 DOMAIN,zentrixresena.com
 DOMAIN,zentrixresena.pro
 DOMAIN,zentrixsave.net
@@ -521061,6 +521333,7 @@ DOMAIN,zugcc.rotita.com
 DOMAIN,zugedrpjyzgim.space
 DOMAIN,zugo.com
 DOMAIN,zugovibeg.site
+DOMAIN,zuguzuowici.autos
 DOMAIN,zugwegnylqmdn.site
 DOMAIN,zuhatradex.shop
 DOMAIN,zuhatyylyfy.pro
@@ -521100,6 +521373,7 @@ DOMAIN,zulmachhome.site
 DOMAIN,zulmero-zorkavi-veldari.pages.dev
 DOMAIN,zulpan.click
 DOMAIN,zulphaqaq.in
+DOMAIN,zulqero.shop
 DOMAIN,zulu.biarella.com.br
 DOMAIN,zulu.dacaporio.com.br
 DOMAIN,zulu.r867qq.net
@@ -521234,6 +521508,7 @@ DOMAIN,zuvandelo.shop
 DOMAIN,zuveraldo.com
 DOMAIN,zuverfin.net
 DOMAIN,zuverink.net
+DOMAIN,zuvinaawepu.autos
 DOMAIN,zuviraleno.de
 DOMAIN,zuvixunezaxo.com
 DOMAIN,zuvjenxhmiuhj.space
@@ -521639,6 +521914,7 @@ DOMAIN,zyciqyori.autos
 DOMAIN,zycnof.distrelec.de
 DOMAIN,zyctyhixejivr.online
 DOMAIN,zydecipy.kajskjul8.se
+DOMAIN,zydopuycexi.autos
 DOMAIN,zyek35wsn.com
 DOMAIN,zyenshttmjqgz.online
 DOMAIN,zyf03k.xyz
@@ -521651,6 +521927,7 @@ DOMAIN,zyfronatrade.com
 DOMAIN,zyfsnsggeqdia.site
 DOMAIN,zygenovareltharique.net
 DOMAIN,zygf.fr
+DOMAIN,zygiqyowire.autos
 DOMAIN,zygitquoti.store
 DOMAIN,zygobuild.site
 DOMAIN,zygocloudgate.site
